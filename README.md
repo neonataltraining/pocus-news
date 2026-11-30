@@ -17,3 +17,7 @@ The download buttons on the website link to the PDFs in `files/`. Replace a file
 The "Event calendar" page (`pages/events.html`) reads `events.json`. Each event has `title`, `start`, `end` (YYYY-MM-DD), `city`, `country`, `format` (in person / online / hybrid), `type` (course / conference / webinar), `topic` (pocus / neonatology / paediatrics), `organiser`, `url`, and optionally `featured` (shown at the top), `text` and `language` ("sv" = Swedish-speaking, shown with a Swedish badge and filter). Past events are hidden automatically.
 
 Suggestions from the page's form arrive in `data/event-submissions.jsonl` (collected every 2 hours by `.github/workflows/events.yml`) with status `pending`. They are checked against the organiser's own website before being added to `events.json`; set `status` to `added` or `rejected` afterwards. The workflow also rebuilds `events.ics`, a calendar feed people can subscribe to.
+
+Sources to check at every update (in addition to a general web search):
+- Svenska Neonatalföreningen: the "Kalender" list on https://neo.barnlakarforeningen.se/ and each event page under https://neo.barnlakarforeningen.se/kalender/. Add neonatal, paediatric and POCUS events with `"source":"neonatalforeningen"`. Events held in Swedish (Swedish title or national Swedish meeting) get `"language":"sv"`; English-language international events listed there do not. Merge duplicate listings of the same event.
+- https://www.neoguide.org/neoguide-conferences.html and https://99nicu.org/calendar/
