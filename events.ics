@@ -6,7 +6,7 @@ X-WR-CALNAME:Neonatal & POCUS events
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 UID:20270531-NeonatalHemodynamicsPOCUS20277thInternat@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
 SUMMARY:Neonatal Hemodynamics & POCUS 2027 – 7th International Course
@@ -16,7 +16,7 @@ DESCRIPTION:https://neonataltraining.org/registration
 END:VEVENT
 BEGIN:VEVENT
 UID:20261202-NeoHeart2026@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261206
 SUMMARY:NeoHeart 2026
@@ -25,8 +25,20 @@ URL:https://neoheartsociety.org/NeoHeart-2026
 DESCRIPTION:https://neoheartsociety.org/NeoHeart-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:20261203-Controversiesinneonatalpharmacologywebin@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Controversies in neonatal pharmacology (webinar)
+LOCATION:online
+URL:https://neo.barnlakarforeningen.se/kalender/controversies-in-neonatal-
+ pharmacology/
+DESCRIPTION:https://neo.barnlakarforeningen.se/kalender/controversies-in-n
+ eonatal-pharmacology/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261207-HotTopicsinNeonatology2026@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261210
 SUMMARY:Hot Topics in Neonatology 2026
@@ -35,8 +47,21 @@ URL:https://hottopicsinneonatology.nemours.org/
 DESCRIPTION:https://hottopicsinneonatology.nemours.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261215-STutbildningseftermiddagInfektionerochim@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ST-utbildningseftermiddag: Infektioner och immunologi hos nyfödda
+  barn
+LOCATION:Sweden
+URL:https://neo.barnlakarforeningen.se/kalender/st-utbildningseftermiddag-
+ 2/
+DESCRIPTION:https://neo.barnlakarforeningen.se/kalender/st-utbildningsefte
+ rmiddag-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270120-SHINENeonatologyConference@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270123
 SUMMARY:SHINE Neonatology Conference
@@ -46,7 +71,7 @@ DESCRIPTION:https://shineneonatology.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-HongKongPOCUS2027CranialPOCUSandAdvanced@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Hong Kong POCUS 2027 – Cranial POCUS and Advanced Neurocritical 
@@ -57,7 +82,7 @@ DESCRIPTION:https://neopedsacademy.org/workshop/hkpocus2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-TINEC2027PediatricIntensiveCareNeonatalE@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:TINEC 2027 – Pediatric Intensive Care & Neonatal Echocardiograph
@@ -68,7 +93,7 @@ DESCRIPTION:https://tinec.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270129-NeonatalInsightsBestEvidenceandPracticei@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:Neonatal Insights: Best Evidence and Practice in Clinical Neonatol
@@ -79,7 +104,7 @@ DESCRIPTION:https://neonatalinsights.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-AAPWorkshoponNeonatalPerinatalPracticeSt@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:AAP Workshop on Neonatal-Perinatal Practice Strategies
@@ -91,7 +116,7 @@ DESCRIPTION:https://www.aap.org/2027-Workshop-on-Neonatal-Perinatal-Practi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270217-NEOTheConferenceforNeonatology@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
 SUMMARY:NEO: The Conference for Neonatology
@@ -101,7 +126,7 @@ DESCRIPTION:https://www.pediatrix.com/for-clinicians/neo-conference
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-UCDavisNeonatalandPediatricPointofCareUl@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 SUMMARY:UC Davis Neonatal and Pediatric Point-of-Care Ultrasound Course
@@ -113,7 +138,7 @@ DESCRIPTION:https://health.ucdavis.edu/pediatrics/academic-programs/neonat
 END:VEVENT
 BEGIN:VEVENT
 UID:20270311-InternationalNewbornBrainConference@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270314
 SUMMARY:International Newborn Brain Conference
@@ -123,7 +148,7 @@ DESCRIPTION:https://newbornbrainsociety.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270312-CriticalCareUltrasoundPediatricandNeonat@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270314
 SUMMARY:Critical Care Ultrasound: Pediatric and Neonatal
@@ -134,8 +159,20 @@ DESCRIPTION:https://sccm.org/Education-Center/Educational-Programming/Crit
  ical-Care-Ultrasound/Ultrasound-Pediatric-Neonatal
 END:VEVENT
 BEGIN:VEVENT
+UID:20270312-17thSwedishConferenceonUltraEarlyInterve@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:17th Swedish Conference on Ultra-Early Intervention
+LOCATION:Sweden
+URL:https://neo.barnlakarforeningen.se/kalender/ultra-early-intervention-o
+ nline-12-mars-2027/
+DESCRIPTION:https://neo.barnlakarforeningen.se/kalender/ultra-early-interv
+ ention-online-12-mars-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270316-CoolTopicsinNeonatology2027@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:Cool Topics in Neonatology 2027
@@ -144,8 +181,20 @@ URL:https://canneo.org/cool-topics-in-neonatology-2027/
 DESCRIPTION:https://canneo.org/cool-topics-in-neonatology-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270316-NeonatalatransporterNationellkonferens@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Neonatala transporter – Nationell konferens
+LOCATION:Stockholm\, Sweden
+URL:https://neo.barnlakarforeningen.se/kalender/neonatala-transporter-nati
+ onell-konferens-stockholm-16-17-3-2027/
+DESCRIPTION:https://neo.barnlakarforeningen.se/kalender/neonatala-transpor
+ ter-nationell-konferens-stockholm-16-17-3-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270403-FocusonPOCUSNeonatalandPediatricPointofC@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:Focus on POCUS – Neonatal and Pediatric Point-of-Care Ultrasound
@@ -156,8 +205,28 @@ DESCRIPTION:https://www.seattlechildrens.org/healthcare-professionals/educ
  ation/conferences-courses/cme/focus-on-pocus/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270412-Barnveckan2027@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:Barnveckan 2027
+LOCATION:Malmö\, Sweden
+URL:https://barnveckan-2027.mkon.se
+DESCRIPTION:https://barnveckan-2027.mkon.se
+END:VEVENT
+BEGIN:VEVENT
+UID:20270422-GlobalMaternalNewbornandChildHealth2027@neonataltraining.org
+DTSTAMP:20261130T174606Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Global Maternal\, Newborn and Child Health 2027
+LOCATION:Malmö\, Sweden
+URL:https://www.gmnh2027.com
+DESCRIPTION:https://www.gmnh2027.com
+END:VEVENT
+BEGIN:VEVENT
 UID:20270430-PAS2027PediatricAcademicSocietiesMeeting@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270504
 SUMMARY:PAS 2027 – Pediatric Academic Societies Meeting
@@ -167,11 +236,11 @@ DESCRIPTION:https://www.pas-meeting.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270614-UppsalaSymposiumontheCareofTinyBabies202@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:Uppsala Symposium on the Care of Tiny Babies 2027
-LOCATION:
+LOCATION:Uppsala\, Sweden
 URL:https://www.uu.se/en/department/womens-and-childrens-health/research/p
  aediatrics-unit/perinatal-neonatal-and-pediatric-cardiology-research-and-
  pediatric-surgery/uppsala-symposium-on-the-care-of-tiny-babies
@@ -181,7 +250,7 @@ DESCRIPTION:https://www.uu.se/en/department/womens-and-childrens-health/re
 END:VEVENT
 BEGIN:VEVENT
 UID:20270615-ESPNIC202736thInternationalCongress@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270619
 SUMMARY:ESPNIC 2027 – 36th International Congress
@@ -191,7 +260,7 @@ DESCRIPTION:https://www.mcascientificevents.eu/espnic/welcome/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270628-ILUS20273rdInternationalLungUltrasoundSy@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270701
 SUMMARY:ILUS 2027 – 3rd International Lung Ultrasound Symposium
@@ -201,7 +270,7 @@ DESCRIPTION:https://event.unitn.it/ilus2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270919-NECSymposium2027@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270923
 SUMMARY:NEC Symposium 2027
@@ -211,7 +280,7 @@ DESCRIPTION:https://necsociety.org/nec-symposium/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270921-jENS20277thCongressofjointEuropeanNeonat@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270926
 SUMMARY:jENS 2027 – 7th Congress of joint European Neonatal Societies
@@ -221,7 +290,7 @@ DESCRIPTION:https://www.mcascientificevents.eu/jens/
 END:VEVENT
 BEGIN:VEVENT
 UID:20271205-HotTopicsinNeonatology2027@neonataltraining.org
-DTSTAMP:20261130T132630Z
+DTSTAMP:20261130T174606Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271209
 SUMMARY:Hot Topics in Neonatology 2027
