@@ -76,6 +76,13 @@
     "group": "Vascular access",
     "links": [
       {
+        "name": "NEVAT – Neonatal European Vascular Access Team",
+        "text": "Guidelines, research, teaching videos, webinars, hands-on courses and Q&A on neonatal vascular access.",
+        "url": "https://neonat.org/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
         "name": "NEVAT position paper: Vascular access in the newborn",
         "text": "Position paper of the Neonatal European Vascular Access Teams (NEVAT), European Journal of Pediatrics, 2025.",
         "url": "https://link.springer.com/article/10.1007/s00431-025-06717-1",
