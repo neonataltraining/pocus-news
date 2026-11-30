@@ -44,7 +44,7 @@ def collect():
             continue
         ev = {k: clean(d.get(k), n) for k, n in
               [("title", 160), ("start", 10), ("end", 10), ("city", 80), ("country", 80), ("type", 20),
-               ("format", 20), ("topic", 20), ("organiser", 120), ("url", 300), ("text", 500)]}
+               ("format", 20), ("topic", 20), ("organiser", 120), ("language", 10), ("url", 300), ("text", 500)]}
         new.append({"id": m["id"], "received": m["time"], "status": "pending", "event": ev})
     with open(QUEUE, "a", encoding="utf-8") as f:
         for s in new:

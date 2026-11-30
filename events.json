@@ -29,6 +29,20 @@
     "source": "web"
   },
   {
+    "title": "Controversies in neonatal pharmacology (webinar)",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "webinar",
+    "topic": "neonatology",
+    "organiser": "ESDPPP",
+    "url": "https://neo.barnlakarforeningen.se/kalender/controversies-in-neonatal-pharmacology/",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen"
+  },
+  {
     "title": "Hot Topics in Neonatology 2026",
     "start": "2026-12-07",
     "end": "2026-12-09",
@@ -41,6 +55,21 @@
     "url": "https://hottopicsinneonatology.nemours.org/",
     "added": "2026-11-30",
     "source": "web"
+  },
+  {
+    "title": "ST-utbildningseftermiddag: Infektioner och immunologi hos nyfödda barn",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "city": "",
+    "country": "Sweden",
+    "format": "online",
+    "type": "course",
+    "topic": "neonatology",
+    "organiser": "Svenska Neonatalföreningen",
+    "url": "https://neo.barnlakarforeningen.se/kalender/st-utbildningseftermiddag-2/",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen",
+    "language": "sv"
   },
   {
     "title": "SHINE Neonatology Conference",
@@ -169,6 +198,21 @@
     "source": "web"
   },
   {
+    "title": "17th Swedish Conference on Ultra-Early Intervention",
+    "start": "2027-03-12",
+    "end": "2027-03-12",
+    "city": "",
+    "country": "Sweden",
+    "format": "online",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "",
+    "url": "https://neo.barnlakarforeningen.se/kalender/ultra-early-intervention-online-12-mars-2027/",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen",
+    "language": "sv"
+  },
+  {
     "title": "Cool Topics in Neonatology 2027",
     "start": "2027-03-16",
     "end": "2027-03-18",
@@ -183,6 +227,21 @@
     "source": "web"
   },
   {
+    "title": "Neonatala transporter – Nationell konferens",
+    "start": "2027-03-16",
+    "end": "2027-03-17",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "format": "in person",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "ANTS, Karolinska Universitetssjukhuset",
+    "url": "https://neo.barnlakarforeningen.se/kalender/neonatala-transporter-nationell-konferens-stockholm-16-17-3-2027/",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen",
+    "language": "sv"
+  },
+  {
     "title": "Focus on POCUS – Neonatal and Pediatric Point-of-Care Ultrasound",
     "start": "2027-04-03",
     "end": "2027-04-04",
@@ -195,6 +254,35 @@
     "url": "https://www.seattlechildrens.org/healthcare-professionals/education/conferences-courses/cme/focus-on-pocus/",
     "added": "2026-11-30",
     "source": "web"
+  },
+  {
+    "title": "Barnveckan 2027",
+    "start": "2027-04-12",
+    "end": "2027-04-15",
+    "city": "Malmö",
+    "country": "Sweden",
+    "format": "in person",
+    "type": "conference",
+    "topic": "paediatrics",
+    "organiser": "Svenska Barnläkarföreningen",
+    "url": "https://barnveckan-2027.mkon.se",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen",
+    "language": "sv"
+  },
+  {
+    "title": "Global Maternal, Newborn and Child Health 2027",
+    "start": "2027-04-22",
+    "end": "2027-04-23",
+    "city": "Malmö",
+    "country": "Sweden",
+    "format": "in person",
+    "type": "conference",
+    "topic": "paediatrics",
+    "organiser": "BLF Global Barn- och Ungdomshälsa, SFOG, Lund University",
+    "url": "https://www.gmnh2027.com",
+    "added": "2026-11-30",
+    "source": "neonatalforeningen"
   },
   {
     "title": "PAS 2027 – Pediatric Academic Societies Meeting",
@@ -214,8 +302,8 @@
     "title": "Uppsala Symposium on the Care of Tiny Babies 2027",
     "start": "2027-06-14",
     "end": "2027-06-16",
-    "city": "",
-    "country": "",
+    "city": "Uppsala",
+    "country": "Sweden",
     "format": "",
     "type": "conference",
     "topic": "neonatology",
