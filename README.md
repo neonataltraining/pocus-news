@@ -21,3 +21,7 @@ Suggestions from the page's form arrive in `data/event-submissions.jsonl` (colle
 Sources to check at every update (in addition to a general web search):
 - Svenska Neonatalföreningen: the "Kalender" list on https://neo.barnlakarforeningen.se/ and each event page under https://neo.barnlakarforeningen.se/kalender/. Add neonatal, paediatric and POCUS events with `"source":"neonatalforeningen"`. Events held in Swedish (Swedish title or national Swedish meeting) get `"language":"sv"`; English-language international events listed there do not. Merge duplicate listings of the same event.
 - https://www.neoguide.org/neoguide-conferences.html and https://99nicu.org/calendar/
+
+## Useful links
+
+The "Useful links" page (`pages/links.html`) reads `links.json`: a list of groups, each with `group` and `links` (`name`, `text` = one neutral sentence, `url` (https only), `kind`, `language` "en"/"sv"). At every calendar update, also check that each link still works and still shows the described content; fix moved links, remove dead ones, and mention changes in the summary. Only add new links that are clearly useful, free or reputable, and verified (no commercial sales pages).

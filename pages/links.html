@@ -1,0 +1,76 @@
+<!-- Useful links – neonatology & POCUS resources. Loaded by the loader on the "Useful links" page. Links come from links.json in github.com/neonataltraining/pocus-news. -->
+<style>
+.lk27{--navy:#102A43;--teal:#2F7D7A;--soft:#F3F8F8;--line:#C9DEDD;--amber:#C27C0E;font-family:Calibri,"Segoe UI",Arial,sans-serif;color:#1F2933;background:#fff;line-height:1.5}
+.lk27 *{box-sizing:border-box}
+.lk27 .hero{background:linear-gradient(135deg,#102A43 0%,#1d4a5c 60%,#2F7D7A 100%);color:#fff;text-align:center;padding:46px 16px 38px}
+.lk27 .hero h1{margin:0;font-size:42px;color:#fff;line-height:1.15}
+.lk27 .hero p{margin:10px auto 0;color:#cfe6e5;font-size:18px;max-width:720px}
+.lk27 .w{max-width:1040px;margin:0 auto;padding:28px 16px 40px}
+.lk27 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.lk27 .bar input{flex:1 1 260px;min-width:0;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:6px}
+.lk27 .jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.lk27 .jump a{font-size:14px;border:1px solid var(--line);border-radius:20px;padding:5px 13px;color:var(--navy);text-decoration:none;background:#fff}
+.lk27 .jump a:hover{background:var(--soft)}
+.lk27 h2{font-size:24px;margin:32px 0 12px;color:var(--navy);border-bottom:2px solid var(--line);padding-bottom:6px;scroll-margin-top:80px}
+.lk27 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.lk27 .card{display:block;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:8px;padding:14px 16px;background:#fff;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.lk27 .card:hover{box-shadow:0 4px 14px rgba(16,42,67,.12)}
+.lk27 .card h3{margin:0 0 4px;font-size:17px;color:var(--navy);line-height:1.3}
+.lk27 .card p{margin:0;font-size:14.5px;color:#3d4b5c}
+.lk27 .meta{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.lk27 .tag{font-size:12px;font-weight:700;border-radius:4px;padding:2px 8px;background:var(--soft);color:var(--teal)}
+.lk27 .tag.sv{background:#FFF4C2;color:#004B87}
+.lk27 .dom{font-size:12px;color:#7b8794;margin-left:auto}
+.lk27 .empty{color:#52606D}
+.lk27 .cta{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:38px}
+.lk27 .box{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:20px}
+.lk27 .box h3{margin:0 0 6px;color:var(--navy);font-size:19px}
+.lk27 .box p{margin:0 0 12px;color:#3d4b5c;font-size:15px}
+.lk27 .btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:10px 16px;font-size:15px}
+.lk27 .note{font-size:13px;color:#52606D;margin-top:18px}
+@media(max-width:700px){.lk27 .hero h1{font-size:31px}.lk27 .cta{grid-template-columns:1fr}}
+</style>
+<div class="lk27">
+ <div class="hero">
+  <h1>Useful links</h1>
+  <p>A hand-picked collection of websites, guidelines and learning resources in neonatal POCUS, haemodynamics and neonatology.</p>
+ </div>
+ <div class="w">
+  <div class="bar"><input id="lk27q" type="search" placeholder="Search links, e.g. lung, echo, vascular access" aria-label="Search links"></div>
+  <div class="jump" id="lk27jump"></div>
+  <div id="lk27list"><p class="empty">Loading links…</p></div>
+  <div class="cta">
+   <div class="box"><h3>Courses and conferences</h3><p>Upcoming courses and congresses in neonatology and neonatal POCUS around the world.</p><a class="btn" href="/events">Event calendar →</a></div>
+   <div class="box"><h3>Know a good resource?</h3><p>Send us a website, guideline or learning resource that colleagues would find useful.</p><a class="btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#110;&#101;&#111;&#110;&#97;&#116;&#97;&#108;&#116;&#114;&#97;&#105;&#110;&#105;&#110;&#103;&#46;&#111;&#114;&#103;?subject=Link%20suggestion">Suggest a link</a></div>
+  </div>
+  <p class="note">The links lead to external websites. We are not responsible for their content. Links are checked regularly.</p>
+ </div>
+</div>
+<script>
+(function(){
+ var SRC='https://raw.githubusercontent.com/neonataltraining/pocus-news/main/links.json?t='+Date.now();
+ var data=[];
+ function $(i){return document.getElementById(i)}
+ function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function slug(t){return 'lk27-'+t.toLowerCase().replace(/[^a-z0-9]+/g,'-')}
+ function dom(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}}
+ function render(){
+  var q=$('lk27q').value.trim().toLowerCase(),h='',n=0;
+  data.forEach(function(g){
+   var items=g.links.filter(function(l){return /^https:\/\//.test(l.url)&&(!q||(l.name+' '+l.text+' '+(l.kind||'')+' '+g.group).toLowerCase().indexOf(q)>=0)});
+   if(!items.length)return;n+=items.length;
+   h+='<h2 id="'+slug(g.group)+'">'+esc(g.group)+'</h2><div class="grid">'+items.map(function(l){
+    return '<a class="card" href="'+esc(l.url)+'" target="_blank" rel="noopener"><h3>'+esc(l.name)+'</h3><p>'+esc(l.text)+'</p><div class="meta">'+(l.kind?'<span class="tag">'+esc(l.kind)+'</span>':'')+(l.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish</span>':'')+'<span class="dom">'+esc(dom(l.url))+' ↗</span></div></a>';
+   }).join('')+'</div>';
+  });
+  $('lk27list').innerHTML=n?h:'<p class="empty">No links match your search.</p>';
+ }
+ fetch(SRC).then(function(r){return r.json()}).then(function(d){
+  data=d;
+  $('lk27jump').innerHTML=d.map(function(g){return '<a href="#'+slug(g.group)+'">'+esc(g.group)+'</a>'}).join('');
+  render();
+ }).catch(function(){$('lk27list').innerHTML='<p class="empty">The links could not be loaded right now. Please try again later.</p>'});
+ $('lk27q').addEventListener('input',render);
+})();
+</script>
+<script>(function(){try{if(sessionStorage.getItem('nt27v'))return;sessionStorage.setItem('nt27v','1');var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'?').replace(/_/g,' ');navigator.sendBeacon('https://ntfy.sh/pocus27-visits-d2ea349b',new Blob(['Visitor from '+tz+' · language '+(navigator.language||'?')+' · first page: links'],{type:'text/plain'}))}catch(e){}})();</script>

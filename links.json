@@ -1,0 +1,172 @@
+[
+  {
+    "group": "POCUS & ultrasound",
+    "links": [
+      {
+        "name": "ESPNIC international POCUS guidelines",
+        "text": "International evidence-based guidelines on point-of-care ultrasound for critically ill neonates and children, from the ESPNIC POCUS Working Group (Critical Care, 2020).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32093763/",
+        "kind": "Guideline",
+        "language": "en"
+      },
+      {
+        "name": "NicuPocus – Resources",
+        "text": "Reference list of neonatal echocardiography and POCUS review papers, practice guidelines, books and courses.",
+        "url": "https://www.nicupocus.com/resources.html",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "NeoCardio Lab – POCUS",
+        "text": "Teaching pages on neonatal POCUS: curriculum, case-based POCUS, lung, cranial and vascular access ultrasound.",
+        "url": "https://www.neocardiolab.com/pocus",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "NeopedHub – Point-of-care ultrasound",
+        "text": "Short curated list of POCUS learning sites for neonatal and paediatric clinicians.",
+        "url": "https://neopedhub.com/pocus",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "POCUS Journal – Education",
+        "text": "Directory of POCUS learning resources by specialty, including a paediatrics list.",
+        "url": "https://pocusjournal.com/education/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "EuroBrainUS – Neonatal cranial ultrasound",
+        "text": "ESPR group running basic and advanced neonatal cranial ultrasound courses, with their publications.",
+        "url": "https://www.espr.eu/SIGs/neonatal_cranial_ultrasound_courses.php",
+        "kind": "Courses",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "group": "Haemodynamics & echocardiography",
+    "links": [
+      {
+        "name": "ASE guidelines: Targeted neonatal echocardiography and cardiac POCUS",
+        "text": "Guidelines and recommendations for targeted neonatal echocardiography and cardiac POCUS in the NICU (American Society of Echocardiography, 2024). PDF.",
+        "url": "https://www.asecho.org/wp-content/uploads/2024/04/PIIS0894731723006235.pdf",
+        "kind": "Guideline",
+        "language": "en"
+      },
+      {
+        "name": "NeoCardio Lab – Training pathways in neonatal haemodynamics",
+        "text": "Overview of training routes in neonatal haemodynamics and targeted neonatal echocardiography.",
+        "url": "https://www.neocardiolab.com/tnecho-and-neonatal-hemodynamics/training-pathways-in-neonatal-hemodynamics",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "Neonatal Hemodynamics Research Centre – Fellowships",
+        "text": "List of neonatal haemodynamics and targeted neonatal echo fellowships worldwide, with contacts.",
+        "url": "https://neonatalhemodynamics.com/index.php/fellowship-opportunities/",
+        "kind": "Training",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "group": "Vascular access",
+    "links": [
+      {
+        "name": "NEVAT position paper: Vascular access in the newborn",
+        "text": "Position paper of the Neonatal European Vascular Access Teams (NEVAT), European Journal of Pediatrics, 2025.",
+        "url": "https://link.springer.com/article/10.1007/s00431-025-06717-1",
+        "kind": "Guideline",
+        "language": "en"
+      },
+      {
+        "name": "ESPR – Paediatric & Neonatal Vascular Access group",
+        "text": "European special interest group working on guidelines, courses and research in neonatal vascular access.",
+        "url": "https://www.espr.eu/SIGs/Paediatric_Neonatal_Vascular_Access.php",
+        "kind": "Society",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "group": "Neonatology – learning & networks",
+    "links": [
+      {
+        "name": "Newborn Brain Society – Educational webinars",
+        "text": "Weekly neonatal brain webinars, plus nursing and trainee series.",
+        "url": "https://newbornbrainsociety.org/educational-webinars/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "University of Calgary – Neonatal neurocritical care modules",
+        "text": "Free online module bundle on cranial ultrasound, aEEG/EEG, HIE examination, brain MRI and more (sign-up needed).",
+        "url": "https://cumming.ucalgary.ca/departments/pediatrics/education-training/harvey-sarnat-clinical-research-fellowship-neonatal-neurocritical-care/nncc-teaching-modules",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "99nicu",
+        "text": "Community site and forum for neonatal care professionals, with an event calendar.",
+        "url": "https://99nicu.org/",
+        "kind": "Community",
+        "language": "en"
+      },
+      {
+        "name": "Neonatal Nuggets – Free neonatal educational resources",
+        "text": "A curated list of free neonatal resources: websites, YouTube channels and tools.",
+        "url": "https://talatalksnicu.substack.com/p/issue-21-a-list-of-free-neonatal",
+        "kind": "Learning",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "group": "Societies & organisations",
+    "links": [
+      {
+        "name": "ESPR – European Society for Paediatric Research",
+        "text": "European society behind jENS and CEPAS, special interest groups and the European School of Neonatology.",
+        "url": "https://www.espr.eu/index.php",
+        "kind": "Society",
+        "language": "en"
+      },
+      {
+        "name": "EFCNI – European Foundation for the Care of Newborn Infants",
+        "text": "European organisation for newborn health and families of preterm and ill newborns.",
+        "url": "https://efcni.org/",
+        "kind": "Organisation",
+        "language": "en"
+      }
+    ]
+  },
+  {
+    "group": "Swedish resources",
+    "links": [
+      {
+        "name": "Svenska Neonatalföreningen",
+        "text": "Swedish Neonatal Society: national guidelines, working groups, courses and an event calendar.",
+        "url": "https://neo.barnlakarforeningen.se/",
+        "kind": "Society",
+        "language": "sv"
+      },
+      {
+        "name": "SNQ – Svenskt neonatalt kvalitetsregister",
+        "text": "The Swedish Neonatal Quality Register.",
+        "url": "https://www.snq.se",
+        "kind": "Registry",
+        "language": "sv"
+      },
+      {
+        "name": "Socialstyrelsen – ST-kurser i neonatologi",
+        "text": "Course subject description for specialist training (ST) in neonatology.",
+        "url": "https://socialstyrelsen.se/kunskapsstod-och-regler/utbildning/kursamnen/sok-kursamne/neonatologi/",
+        "kind": "Training",
+        "language": "sv"
+      }
+    ]
+  }
+]
