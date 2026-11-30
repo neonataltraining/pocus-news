@@ -1,30 +1,37 @@
 [
-  {
-    "date": "2026-11-03",
-    "title": "Registration is now open!",
-    "text": "Registration for Neonatal Hemodynamics & POCUS 2027 in Gothenburg, 31 May – 3 June 2027, is now open. Early bird prices apply until 28 February 2027, and places are limited, so we recommend registering early. We look forward to welcoming you in Gothenburg!",
-    "link": "https://neonataltraining.org/registration",
-    "linkText": "Register now"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "New date: registration opens on 3 November",
-    "text": "We apologise, but the opening of registration has to move a little. Registration for POCUS 2027 now opens on Tuesday 3 November 2026. Everything else stays the same, and we look forward to welcoming you in Gothenburg.",
-    "link": "https://neonataltraining.org/registration",
-    "linkText": "Go to registration"
-  },
-  {
-    "date": "2026-10-30",
-    "title": "All course information is now online",
-    "text": "You can now find all information about POCUS 2027 under the tab POCUS 2027 in the menu: practical details, the programme, registration and more information.",
-    "link": "",
-    "linkText": ""
-  },
-  {
-    "date": "2026-10-30",
-    "title": "Registration for POCUS 2027 opens on 3 November",
-    "text": "We are happy to announce that registration for Neonatal Hemodynamics & POCUS 2027 in Gothenburg, 31 May – 3 June 2027, opens on 3 November 2026. This year the course grows to four days, with GI ultrasound and NEC as a new focus, and Prof. Alan Daneman from SickKids, Toronto joins our international faculty. Early bird prices apply until 28 February 2027, and places are limited.",
-    "link": "",
-    "linkText": ""
-  }
+ {
+  "date": "2026-11-30",
+  "title": "Two Canadian guest lecturers in 2027",
+  "text": "We are happy to announce that, next to Prof. Alan Daneman from SickKids in Toronto, who joins us in Gothenburg to teach GI and NEC ultrasound, Prof. Khorshid Mohammad from Alberta Children's Hospital and the University of Calgary will be our online guest lecturer this year. Prof. Mohammad is known for his work in neonatal neurocritical care, and on Monday 31 May he will speak about assessing neonatal cerebral haemodynamics at the bedside.",
+  "link": "https://neonataltraining.org/program",
+  "linkText": "See the programme"
+ },
+ {
+  "date": "2026-11-03",
+  "title": "Registration is now open!",
+  "text": "Registration for Neonatal Hemodynamics & POCUS 2027 in Gothenburg, 31 May – 3 June 2027, is now open. Early bird prices apply until 28 February 2027, and places are limited, so we recommend registering early. We look forward to welcoming you in Gothenburg!",
+  "link": "https://neonataltraining.org/registration",
+  "linkText": "Register now"
+ },
+ {
+  "date": "2026-10-30",
+  "title": "New date: registration opens on 3 November",
+  "text": "We apologise, but the opening of registration has to move a little. Registration for POCUS 2027 now opens on Tuesday 3 November 2026. Everything else stays the same, and we look forward to welcoming you in Gothenburg.",
+  "link": "https://neonataltraining.org/registration",
+  "linkText": "Go to registration"
+ },
+ {
+  "date": "2026-10-30",
+  "title": "All course information is now online",
+  "text": "You can now find all information about POCUS 2027 under the tab POCUS 2027 in the menu: practical details, the programme, registration and more information.",
+  "link": "",
+  "linkText": ""
+ },
+ {
+  "date": "2026-10-30",
+  "title": "Registration for POCUS 2027 opens on 3 November",
+  "text": "We are happy to announce that registration for Neonatal Hemodynamics & POCUS 2027 in Gothenburg, 31 May – 3 June 2027, opens on 3 November 2026. This year the course grows to four days, with GI ultrasound and NEC as a new focus, and Prof. Alan Daneman from SickKids, Toronto joins our international faculty. Early bird prices apply until 28 February 2027, and places are limited.",
+  "link": "",
+  "linkText": ""
+ }
 ]
