@@ -10,6 +10,20 @@
         "language": "en"
       },
       {
+        "name": "NeoPeds Academy",
+        "text": "Neonatal and paediatric POCUS education: diplomas, courses, workshops, conferences and clinical tools.",
+        "url": "https://neopedsacademy.org/",
+        "kind": "Courses",
+        "language": "en"
+      },
+      {
+        "name": "CNPOCUS – Canadian Neonatal POCUS Society",
+        "text": "Not-for-profit society for neonatal point-of-care ultrasound education and physiology-based bedside decision-making in Canada.",
+        "url": "https://cnpocus.org/",
+        "kind": "Society",
+        "language": "en"
+      },
+      {
         "name": "NicuPocus – Resources",
         "text": "Reference list of neonatal echocardiography and POCUS review papers, practice guidelines, books and courses.",
         "url": "https://www.nicupocus.com/resources.html",
