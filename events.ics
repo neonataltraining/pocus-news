@@ -1,0 +1,194 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Neonatal Training//Event calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Neonatal & POCUS events
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:20270531-NeonatalHemodynamicsPOCUS20277thInternat@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270604
+SUMMARY:Neonatal Hemodynamics & POCUS 2027 – 7th International Course
+LOCATION:Gothenburg\, Sweden
+URL:https://neonataltraining.org/registration
+DESCRIPTION:https://neonataltraining.org/registration
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202-NeoHeart2026@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261206
+SUMMARY:NeoHeart 2026
+LOCATION:New Orleans\, LA\, USA
+URL:https://neoheartsociety.org/NeoHeart-2026
+DESCRIPTION:https://neoheartsociety.org/NeoHeart-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-HotTopicsinNeonatology2026@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:Hot Topics in Neonatology 2026
+LOCATION:National Harbor\, MD\, USA
+URL:https://hottopicsinneonatology.nemours.org/
+DESCRIPTION:https://hottopicsinneonatology.nemours.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-SHINENeonatologyConference@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:SHINE Neonatology Conference
+LOCATION:Orlando\, FL\, USA
+URL:https://shineneonatology.org/
+DESCRIPTION:https://shineneonatology.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-HongKongPOCUS2027CranialPOCUSandAdvanced@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:Hong Kong POCUS 2027 – Cranial POCUS and Advanced Neurocritical 
+ Care Workshop
+LOCATION:Hong Kong\, China (Hong Kong SAR)
+URL:https://neopedsacademy.org/workshop/hkpocus2027/
+DESCRIPTION:https://neopedsacademy.org/workshop/hkpocus2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-TINEC2027PediatricIntensiveCareNeonatalE@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:TINEC 2027 – Pediatric Intensive Care & Neonatal Echocardiograph
+ y
+LOCATION:Lausanne\, Switzerland
+URL:https://tinec.org/
+DESCRIPTION:https://tinec.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-NeonatalInsightsBestEvidenceandPracticei@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Neonatal Insights: Best Evidence and Practice in Clinical Neonatol
+ ogy
+LOCATION:Houston\, TX\, USA
+URL:https://neonatalinsights.com/
+DESCRIPTION:https://neonatalinsights.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-AAPWorkshoponNeonatalPerinatalPracticeSt@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:AAP Workshop on Neonatal-Perinatal Practice Strategies
+LOCATION:Tucson\, AZ\, USA
+URL:https://www.aap.org/2027-Workshop-on-Neonatal-Perinatal-Practice-Strat
+ egies
+DESCRIPTION:https://www.aap.org/2027-Workshop-on-Neonatal-Perinatal-Practi
+ ce-Strategies
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-NEOTheConferenceforNeonatology@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:NEO: The Conference for Neonatology
+LOCATION:Las Vegas\, NV\, USA
+URL:https://www.pediatrix.com/for-clinicians/neo-conference
+DESCRIPTION:https://www.pediatrix.com/for-clinicians/neo-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-UCDavisNeonatalandPediatricPointofCareUl@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:UC Davis Neonatal and Pediatric Point-of-Care Ultrasound Course
+LOCATION:Sacramento\, CA\, USA
+URL:https://health.ucdavis.edu/pediatrics/academic-programs/neonatal-perin
+ atal-fellowship/pocus/
+DESCRIPTION:https://health.ucdavis.edu/pediatrics/academic-programs/neonat
+ al-perinatal-fellowship/pocus/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270311-InternationalNewbornBrainConference@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:International Newborn Brain Conference
+LOCATION:Brazil
+URL:https://newbornbrainsociety.org/
+DESCRIPTION:https://newbornbrainsociety.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270316-CoolTopicsinNeonatology2027@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Cool Topics in Neonatology 2027
+LOCATION:USA (California)
+URL:https://canneo.org/cool-topics-in-neonatology-2027/
+DESCRIPTION:https://canneo.org/cool-topics-in-neonatology-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-PAS2027PediatricAcademicSocietiesMeeting@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270504
+SUMMARY:PAS 2027 – Pediatric Academic Societies Meeting
+LOCATION:Minneapolis\, MN\, USA
+URL:https://www.pas-meeting.org/
+DESCRIPTION:https://www.pas-meeting.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-ESPNIC202736thInternationalCongress@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270619
+SUMMARY:ESPNIC 2027 – 36th International Congress
+LOCATION:Budapest\, Hungary
+URL:https://www.mcascientificevents.eu/espnic/welcome/
+DESCRIPTION:https://www.mcascientificevents.eu/espnic/welcome/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270628-ILUS20273rdInternationalLungUltrasoundSy@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:ILUS 2027 – 3rd International Lung Ultrasound Symposium
+LOCATION:Trento\, Italy
+URL:https://event.unitn.it/ilus2027/
+DESCRIPTION:https://event.unitn.it/ilus2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270919-NECSymposium2027@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:NEC Symposium 2027
+LOCATION:San Diego\, CA\, USA
+URL:https://necsociety.org/nec-symposium/
+DESCRIPTION:https://necsociety.org/nec-symposium/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270921-jENS20277thCongressofjointEuropeanNeonat@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270926
+SUMMARY:jENS 2027 – 7th Congress of joint European Neonatal Societies
+LOCATION:Bilbao\, Spain
+URL:https://www.mcascientificevents.eu/jens/
+DESCRIPTION:https://www.mcascientificevents.eu/jens/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271205-HotTopicsinNeonatology2027@neonataltraining.org
+DTSTAMP:20261130T130119Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271209
+SUMMARY:Hot Topics in Neonatology 2027
+LOCATION:Washington\, DC\, USA
+URL:https://hottopicsinneonatology.nemours.org/
+DESCRIPTION:https://hottopicsinneonatology.nemours.org/
+END:VEVENT
+END:VCALENDAR

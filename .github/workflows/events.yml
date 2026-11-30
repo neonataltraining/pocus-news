@@ -1,0 +1,23 @@
+name: Event calendar
+on:
+  schedule:
+    - cron: "41 */2 * * *"   # collect event suggestions every 2 hours (ntfy keeps them 12 h)
+  push:
+    paths: ["events.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - if: github.event_name != 'push'
+        run: python3 scripts/events.py collect
+      - run: python3 scripts/events.py ics
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          touch data/event-submissions.jsonl
+          git add events.ics data/event-submissions.jsonl
+          git diff --cached --quiet || (git commit -m "Update event calendar" && git pull --rebase -q && git push)

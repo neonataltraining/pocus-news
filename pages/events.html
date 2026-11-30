@@ -1,0 +1,171 @@
+<!-- Event calendar – neonatology & neonatal/paediatric POCUS. Paste into ONE "Embed code" element (full width). Events load from github.com/neonataltraining/pocus-news (events.json). Suggestions from the form go to a review queue and are checked before they appear. -->
+<style>
+.ev27{--navy:#102A43;--teal:#2F7D7A;--lt:#5A9E98;--soft:#F3F8F8;--line:#C9DEDD;--amber:#C27C0E;font-family:Calibri,"Segoe UI",Arial,sans-serif;color:#1F2933;background:#fff;line-height:1.5}
+.ev27 *{box-sizing:border-box}
+.ev27 .hero{background:linear-gradient(135deg,#102A43 0%,#1d4a5c 60%,#2F7D7A 100%);color:#fff;text-align:center;padding:46px 16px 38px}
+.ev27 .hero h1{margin:0;font-size:42px;color:#fff;line-height:1.15}
+.ev27 .hero p{margin:10px auto 0;color:#cfe6e5;font-size:18px;max-width:720px}
+.ev27 .hero .hb{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.ev27 .btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border:0;border-radius:6px;padding:11px 18px;font-size:16px;cursor:pointer;font-family:inherit}
+.ev27 .btn.ghost{background:transparent;border:2px solid #94C5C4;color:#fff}
+.ev27 .btn:hover{filter:brightness(1.08)}
+.ev27 .w{max-width:1040px;margin:0 auto;padding:30px 16px 40px}
+.ev27 .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:26px}
+.ev27 .feat .card{border-top:5px solid var(--amber);background:#FFF9EF}
+.ev27 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+.ev27 .bar input,.ev27 .bar select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#1F2933}
+.ev27 .bar input{flex:1 1 220px;min-width:0}
+.ev27 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.ev27 .chip{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:20px;padding:6px 14px;cursor:pointer}
+.ev27 .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ev27 .count{font-size:14px;color:#52606D;margin:10px 0 0}
+.ev27 h2{font-size:24px;margin:30px 0 12px;color:var(--navy);border-bottom:2px solid var(--line);padding-bottom:6px}
+.ev27 h3.m{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--teal);margin:24px 0 10px}
+.ev27 .list{display:flex;flex-direction:column;gap:12px}
+.ev27 .card{display:flex;gap:16px;border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:8px;padding:14px 16px;background:#fff}
+.ev27 .card.pocus{border-left-color:var(--amber)}
+.ev27 .dt{flex:0 0 74px;text-align:center;background:var(--soft);border-radius:6px;padding:8px 4px;align-self:flex-start}
+.ev27 .dt b{display:block;font-size:26px;color:var(--navy);line-height:1}
+.ev27 .dt span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--teal);font-weight:700;margin-top:3px}
+.ev27 .bd{flex:1;min-width:0}
+.ev27 .bd h4{margin:0 0 3px;font-size:18px;color:var(--navy);line-height:1.3}
+.ev27 .bd .meta{font-size:14px;color:#52606D}
+.ev27 .tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.ev27 .tag{font-size:12px;font-weight:700;border-radius:4px;padding:2px 8px;background:var(--soft);color:var(--teal)}
+.ev27 .tag.p{background:#FCEFD8;color:#8a5a08}
+.ev27 .tag.o{background:#E6EEF8;color:#24476b}
+.ev27 .act{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
+.ev27 .act a{color:var(--teal);font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+.ev27 .act a:hover{text-decoration:underline}
+.ev27 .empty{color:#52606D}
+.ev27 .sub{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:22px 20px;margin-top:36px}
+.ev27 .sub h2{margin-top:0;border:0;padding:0}
+.ev27 .sub p{margin:0 0 14px;color:#3d4b5c}
+.ev27 form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ev27 label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--navy);gap:4px}
+.ev27 label.full{grid-column:1/-1}
+.ev27 form input,.ev27 form select,.ev27 form textarea{font:inherit;font-weight:400;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#1F2933;width:100%}
+.ev27 form textarea{min-height:80px;resize:vertical}
+.ev27 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ev27 .msg{grid-column:1/-1;font-size:15px;margin:0}
+.ev27 .msg.ok{color:#1d6b3a;font-weight:700}
+.ev27 .msg.err{color:#a3261b;font-weight:700}
+.ev27 .note{font-size:13px;color:#52606D;margin-top:18px}
+@media(max-width:700px){.ev27 .hero h1{font-size:31px}.ev27 form{grid-template-columns:1fr}.ev27 .dt{flex-basis:60px}.ev27 .dt b{font-size:22px}}
+</style>
+<div class="ev27">
+ <div class="hero">
+  <h1>Event calendar</h1>
+  <p>Courses and conferences in neonatology and neonatal &amp; paediatric POCUS around the world, updated regularly.</p>
+  <div class="hb"><a class="btn" href="#ev27add">Add your event</a><a class="btn ghost" id="ev27ics" href="#">Download calendar (.ics)</a></div>
+ </div>
+ <div class="w">
+  <div class="feat" id="ev27feat"></div>
+  <div class="bar">
+   <input id="ev27q" type="search" placeholder="Search by name, city or country" aria-label="Search events">
+   <select id="ev27type" aria-label="Type"><option value="">Courses and conferences</option><option value="course">Courses only</option><option value="conference">Conferences only</option></select>
+   <select id="ev27fmt" aria-label="Format"><option value="">In person and online</option><option value="online">Online or hybrid</option><option value="in person">In person only</option></select>
+  </div>
+  <div class="chips" id="ev27chips">
+   <button class="chip on" data-t="">All topics</button>
+   <button class="chip" data-t="pocus">POCUS &amp; ultrasound</button>
+   <button class="chip" data-t="neonatology">Neonatology</button>
+   <button class="chip" data-t="paediatrics">Paediatrics</button>
+  </div>
+  <p class="count" id="ev27count"></p>
+  <div id="ev27list"><p class="empty">Loading events…</p></div>
+
+  <div class="sub" id="ev27add">
+   <h2>Add your event</h2>
+   <p>Organising a course, workshop, webinar or conference in neonatology or neonatal/paediatric POCUS? Send it to us. We check every event before it appears in the calendar, usually within a few days.</p>
+   <form id="ev27form" novalidate>
+    <label class="full">Event name *<input name="title" required maxlength="160"></label>
+    <label>Start date *<input name="start" type="date" required></label>
+    <label>End date<input name="end" type="date"></label>
+    <label>City<input name="city" maxlength="80"></label>
+    <label>Country<input name="country" maxlength="80"></label>
+    <label>Type<select name="type"><option value="course">Course / workshop</option><option value="conference">Conference / congress</option><option value="webinar">Webinar</option></select></label>
+    <label>Format<select name="format"><option value="in person">In person</option><option value="online">Online</option><option value="hybrid">Hybrid</option></select></label>
+    <label>Topic<select name="topic"><option value="pocus">POCUS &amp; ultrasound</option><option value="neonatology">Neonatology</option><option value="paediatrics">Paediatrics</option></select></label>
+    <label>Organiser<input name="organiser" maxlength="120"></label>
+    <label class="full">Event website *<input name="url" type="url" required placeholder="https://" maxlength="300"></label>
+    <label class="full">Short description (optional)<textarea name="text" maxlength="500"></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Leave empty<input name="website2" tabindex="-1" autocomplete="off"></label></div>
+    <div><button class="btn" type="submit">Send event</button></div>
+    <p class="msg" id="ev27msg" role="status"></p>
+   </form>
+  </div>
+  <p class="note">Dates and details come from the organisers' own websites. Please check with the organiser before you book travel. Is something wrong or missing? Write to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#110;&#101;&#111;&#110;&#97;&#116;&#97;&#108;&#116;&#114;&#97;&#105;&#110;&#105;&#110;&#103;&#46;&#111;&#114;&#103;">&#105;&#110;&#102;&#111;&#64;&#110;&#101;&#111;&#110;&#97;&#116;&#97;&#108;&#116;&#114;&#97;&#105;&#110;&#105;&#110;&#103;&#46;&#111;&#114;&#103;</a>.</p>
+ </div>
+</div>
+<script>
+(function(){
+ var SRC='https://raw.githubusercontent.com/neonataltraining/pocus-news/main/events.json?t='+Date.now();
+ var SUBMIT='https://ntfy.sh/pocus27-events-4638936259';
+ var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ var ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
+ var TL={pocus:'POCUS & ultrasound',neonatology:'Neonatology',paediatrics:'Paediatrics'};
+ var all=[],topic='';
+ function $(i){return document.getElementById(i)}
+ function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function today(){try{return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
+ function p(d){var a=(d||'').split('-');return{y:+a[0],m:+a[1]-1,d:+a[2]}}
+ function range(s,e){var a=p(s),b=p(e||s);if(!e||e==s)return a.d+' '+ML[a.m]+' '+a.y;if(a.y!=b.y)return a.d+' '+ML[a.m]+' '+a.y+' – '+b.d+' '+ML[b.m]+' '+b.y;if(a.m!=b.m)return a.d+' '+ML[a.m]+' – '+b.d+' '+ML[b.m]+' '+b.y;return a.d+'–'+b.d+' '+ML[a.m]+' '+a.y}
+ function place(e){return [e.city,e.country].filter(Boolean).join(', ')}
+ function safeUrl(u){return /^https:\/\//.test(u||'')?u:''}
+ function card(e,i){
+  var a=p(e.start),u=safeUrl(e.url),fm=e.format||'';
+  var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'');
+  return '<article class="card'+(e.topic=='pocus'?' pocus':'')+'"><div class="dt"><b>'+a.d+'</b><span>'+M[a.m]+' '+String(a.y).slice(2)+'</span></div><div class="bd"><h4>'+esc(e.title)+'</h4><div class="meta">'+esc(range(e.start,e.end))+(place(e)?' · '+esc(place(e)):'')+(e.organiser?' · '+esc(e.organiser):'')+'</div>'+(e.text?'<div class="meta" style="margin-top:4px">'+esc(e.text)+'</div>':'')+'<div class="tags">'+tags+'</div><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Event website →</a>':'')+'<a data-ics="'+i+'">Add to my calendar</a></div></div></article>';
+ }
+ function icsDate(d,add){var x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+(add||0));return x.toISOString().slice(0,10).replace(/-/g,'')}
+ function icsTxt(t){return String(t||'').replace(/\\/g,'\\\\').replace(/[,;]/g,function(c){return '\\'+c}).replace(/\n/g,'\\n')}
+ function ics(list){
+  var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Neonatal Training//Event calendar//EN','CALSCALE:GREGORIAN'];
+  list.forEach(function(e){L.push('BEGIN:VEVENT','UID:'+icsDate(e.start)+'-'+String(e.title).replace(/[^A-Za-z0-9]/g,'').slice(0,40)+'@neonataltraining.org','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+icsDate(e.start),'DTEND;VALUE=DATE:'+icsDate(e.end||e.start,1),'SUMMARY:'+icsTxt(e.title),'LOCATION:'+icsTxt(place(e)||e.format),'URL:'+(safeUrl(e.url)||''),'DESCRIPTION:'+icsTxt(safeUrl(e.url)),'END:VEVENT')});
+  L.push('END:VCALENDAR');return L.join('\r\n');
+ }
+ function dl(list,name){var b=new Blob([ics(list)],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+ var shown=[];
+ function render(){
+  var q=$('ev27q').value.trim().toLowerCase(),ty=$('ev27type').value,fm=$('ev27fmt').value;
+  shown=all.filter(function(e){
+   if(topic&&e.topic!=topic)return false;
+   if(ty&&e.type!=ty)return false;
+   if(fm=='online'&&!(e.format=='online'||e.format=='hybrid'))return false;
+   if(fm=='in person'&&e.format!='in person')return false;
+   if(q&&(e.title+' '+place(e)+' '+(e.organiser||'')).toLowerCase().indexOf(q)<0)return false;
+   return true});
+  $('ev27count').textContent=shown.length+(shown.length==1?' upcoming event':' upcoming events');
+  if(!shown.length){$('ev27list').innerHTML='<p class="empty">No events match your search.</p>';return}
+  var h='',cur='';
+  shown.forEach(function(e,i){var a=p(e.start),k=ML[a.m]+' '+a.y;if(k!=cur){h+=(cur?'</div>':'')+'<h3 class="m">'+k+'</h3><div class="list">';cur=k}h+=card(e,i)});
+  $('ev27list').innerHTML=h+'</div>';
+ }
+ document.addEventListener('click',function(ev){
+  var t=ev.target;
+  if(t.getAttribute&&t.getAttribute('data-ics')!==null&&t.closest('.ev27')){ev.preventDefault();var src=t.closest('#ev27feat')?all.filter(function(e){return e.featured}):shown;var e=src[+t.getAttribute('data-ics')];if(e)dl([e],String(e.title).replace(/[^A-Za-z0-9]+/g,'-').slice(0,50)+'.ics')}
+  if(t.classList&&t.classList.contains('chip')&&t.closest('#ev27chips')){topic=t.getAttribute('data-t');document.querySelectorAll('#ev27chips .chip').forEach(function(c){c.classList.toggle('on',c==t)});render()}
+ });
+ $('ev27ics').addEventListener('click',function(ev){ev.preventDefault();if(all.length)dl(all,'neonatal-events.ics')});
+ ['ev27q','ev27type','ev27fmt'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
+ fetch(SRC).then(function(r){return r.json()}).then(function(list){
+  var td=today();
+  all=list.filter(function(e){return e.start&&(e.end||e.start)>=td}).sort(function(a,b){return a.start.localeCompare(b.start)||a.title.localeCompare(b.title)});
+  var f=all.filter(function(e){return e.featured});
+  $('ev27feat').innerHTML=f.map(card).join('');
+  render();
+ }).catch(function(){$('ev27list').innerHTML='<p class="empty">The calendar could not be loaded right now. Please try again later.</p>'});
+ $('ev27form').addEventListener('submit',function(ev){
+  ev.preventDefault();var f=ev.target,m=$('ev27msg'),d={};
+  Array.prototype.forEach.call(f.elements,function(x){if(x.name)d[x.name]=x.value.trim()});
+  if(d.website2){m.className='msg ok';m.textContent='Thank you!';return}
+  delete d.website2;
+  if(!d.title||!d.start||!/^https?:\/\/\S+\.\S+/.test(d.url)){m.className='msg err';m.textContent='Please fill in the event name, start date and a website starting with https://';return}
+  if(d.end&&d.end<d.start){m.className='msg err';m.textContent='The end date is before the start date.';return}
+  m.className='msg';m.textContent='Sending…';
+  fetch(SUBMIT,{method:'POST',body:'EVENT '+JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;m.className='msg ok';m.textContent='Thank you! We will check your event and add it to the calendar, usually within a few days.';f.reset()}).catch(function(){m.className='msg err';m.textContent='Sorry, sending failed. Please email the details to info@neonataltraining.org.'});
+ });
+})();
+</script>
+<script>(function(){try{if(sessionStorage.getItem('nt27v'))return;sessionStorage.setItem('nt27v','1');var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'?').replace(/_/g,' ');navigator.sendBeacon('https://ntfy.sh/pocus27-visits-d2ea349b',new Blob(['Visitor from '+tz+' · language '+(navigator.language||'?')+' · first page: events'],{type:'text/plain'}))}catch(e){}})();</script>

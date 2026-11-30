@@ -11,3 +11,9 @@ The "Our sponsors" page reads `sponsors.json`. Each sponsor has `name`, and opti
 ## PDF files
 
 The download buttons on the website link to the PDFs in `files/`. Replace a file under the same name to update it; the link stays the same.
+
+## Event calendar
+
+The "Event calendar" page (`pages/events.html`) reads `events.json`. Each event has `title`, `start`, `end` (YYYY-MM-DD), `city`, `country`, `format` (in person / online / hybrid), `type` (course / conference / webinar), `topic` (pocus / neonatology / paediatrics), `organiser`, `url`, and optionally `featured` (shown at the top) and `text`. Past events are hidden automatically.
+
+Suggestions from the page's form arrive in `data/event-submissions.jsonl` (collected every 2 hours by `.github/workflows/events.yml`) with status `pending`. They are checked against the organiser's own website before being added to `events.json`; set `status` to `added` or `rejected` afterwards. The workflow also rebuilds `events.ics`, a calendar feed people can subscribe to.
