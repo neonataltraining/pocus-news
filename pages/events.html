@@ -53,6 +53,15 @@
 .ev27 .msg{grid-column:1/-1;font-size:15px;margin:0}
 .ev27 .msg.ok{color:#1d6b3a;font-weight:700}
 .ev27 .msg.err{color:#a3261b;font-weight:700}
+.ev27 .nl{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:10px;padding:18px 20px;margin:34px 0 0}
+.ev27 .nl h3{margin:0 0 4px;color:var(--navy);font-size:20px}
+.ev27 .nl p{margin:0;color:#3d4b5c;font-size:15px}
+.ev27 .nlt{flex:1 1 300px}
+.ev27 form.nlf{flex:1 1 380px;display:flex;flex-wrap:wrap;gap:8px;position:relative;overflow:hidden}
+.ev27 .nlf input[name=FIRSTNAME],.ev27 .nlf input[name=EMAIL]{flex:1 1 150px;min-width:0;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.ev27 .nlf .ck{flex-basis:100%;font-size:13.5px;font-weight:400;color:#3d4b5c;display:flex;flex-direction:row;gap:8px;align-items:flex-start}
+.ev27 .nlf .ck input{width:auto;margin-top:3px;padding:0;flex:none}
+.ev27 .nlf .sm{flex-basis:100%;margin:0;font-size:12.5px;color:#52606D}
 .ev27 .note{font-size:13px;color:#52606D;margin-top:18px}
 @media(max-width:700px){.ev27 .hero h1{font-size:31px}.ev27 form{grid-template-columns:1fr}.ev27 .dt{flex-basis:60px}.ev27 .dt b{font-size:22px}}
 </style>
@@ -60,7 +69,7 @@
  <div class="hero">
   <h1>Event calendar</h1>
   <p>Courses and conferences in neonatology and neonatal &amp; paediatric POCUS around the world, updated regularly.</p>
-  <div class="hb"><a class="btn" href="#ev27add">Add your event</a><a class="btn ghost" id="ev27ics" href="#">Download calendar (.ics)</a></div>
+  <div class="hb"><a class="btn" href="#ev27nl">Get it monthly by email</a><a class="btn ghost" href="#ev27add">Add your event</a><a class="btn ghost" id="ev27ics" href="#">Download calendar (.ics)</a></div>
  </div>
  <div class="w">
   <div class="feat" id="ev27feat"></div>
@@ -78,6 +87,16 @@
   </div>
   <p class="count" id="ev27count"></p>
   <div id="ev27list"><p class="empty">Loading events…</p></div>
+
+  <div class="nl" id="ev27nl"><div class="nlt"><h3>Monthly event calendar by email</h3><p>Upcoming courses and conferences in neonatology and neonatal POCUS once a month, plus news about our Gothenburg courses. Free, and you can unsubscribe at any time.</p></div>
+   <form class="nlf" method="POST" action="https://0b2f98e2.sibforms.com/serve/MUIFAFMS_ch3CqFIF9Dc85I2lgj7jXgR0hy4VKPUlqOyf963Z5doSDeRuuKCdXze3hlnYUUHJAMjfbtXIT_jmGmKVBaqwI0RrRWqyH0Gq8MsXGcq4qfzW0MxV9ZODhszmuKmwSKX7H8LETQhUj4T33Owl5KoIt6TeycupJ_O5rgAKZ1wejMPuwIeCtgmIgeGypxChuEagV8eaqW0Sg==" target="_blank">
+    <input name="FIRSTNAME" maxlength="200" required placeholder="First name" aria-label="First name">
+    <input name="EMAIL" type="email" required placeholder="Email address" aria-label="Email address">
+    <button class="btn" type="submit">Sign up</button>
+    <label class="ck"><input type="checkbox" name="OPT_IN" value="1" required> I agree to receive the monthly event calendar and news about Neonatal Training courses by email. I can unsubscribe at any time.</label>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><input type="hidden" name="locale" value="en">
+    <p class="sm">You will get an email to confirm your sign-up. Emails are sent with Brevo (<a href="https://www.brevo.com/en/legal/privacypolicy/" target="_blank" rel="noopener">privacy policy</a>).</p>
+   </form></div>
 
   <div class="sub" id="ev27add">
    <h2>Add your event</h2>
