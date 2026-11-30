@@ -28,6 +28,8 @@ The "Useful links" page (`pages/links.html`) reads `links.json`: a list of group
 
 ## Monthly event-calendar email (Brevo)
 
+**First issue: January 2027** (Frank, 30 Nov 2026). A run in December 2026 does nothing: no draft, no test, no message.
+
 On the 1st of each month a scheduled task prepares the email for the Brevo list "Event calendar" (list id 7):
 1. `python3 scripts/newsletter.py YYYY-MM-01 newsletter/YYYY-MM.html` (events from that date to the end of the next month; our course featured on top), commit and push.
 2. In Brevo (account "Neonatal POCUS course Gothenburg", info@neonataltraining.org): if a campaign named "Event calendar – <Month YYYY>" already exists as a draft, update its content; otherwise create one as a DRAFT with that name, subject "Neonatal event calendar – <Month YYYY>", sender id 2, recipients list 7, and `htmlUrl` = the raw.githubusercontent URL of the file. Never pass scheduledAt or sendAtBestTime, and never send or schedule the campaign: Frank sends it himself from Brevo.
