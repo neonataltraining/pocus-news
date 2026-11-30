@@ -25,3 +25,10 @@ Sources to check at every update (in addition to a general web search):
 ## Useful links
 
 The "Useful links" page (`pages/links.html`) reads `links.json`: a list of groups, each with `group` and `links` (`name`, `text` = one neutral sentence, `url` (https only), `kind`, `language` "en"/"sv"). At every calendar update, also check that each link still works and still shows the described content; fix moved links, remove dead ones, and mention changes in the summary. Only add new links that are clearly useful, free or reputable, and verified (no commercial sales pages).
+
+## Monthly event-calendar email (Brevo)
+
+On the 1st of each month a scheduled task prepares the email for the Brevo list "Event calendar" (list id 7):
+1. `python3 scripts/newsletter.py YYYY-MM-01 newsletter/YYYY-MM.html` (events from that date to the end of the next month; our course featured on top), commit and push.
+2. In Brevo (account "Neonatal POCUS course Gothenburg", info@neonataltraining.org): if a campaign named "Event calendar – <Month YYYY>" already exists as a draft, update its content; otherwise create one as a DRAFT with that name, subject "Neonatal event calendar – <Month YYYY>", sender id 2, recipients list 7, and `htmlUrl` = the raw.githubusercontent URL of the file. Never pass scheduledAt or sendAtBestTime, and never send or schedule the campaign: Frank sends it himself from Brevo.
+3. Send a test of the draft to info@neonataltraining.org, then tell Frank in the project that the draft is ready (number of events, any problems) and that he presses Send in Brevo.
