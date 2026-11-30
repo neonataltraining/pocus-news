@@ -17,9 +17,9 @@
         "language": "en"
       },
       {
-        "name": "NeoCardio Lab – POCUS",
-        "text": "Teaching pages on neonatal POCUS: curriculum, case-based POCUS, lung, cranial and vascular access ultrasound.",
-        "url": "https://www.neocardiolab.com/pocus",
+        "name": "NeoCardio Lab",
+        "text": "Neonatal cardiovascular research and teaching site: TnECHO and haemodynamics, POCUS, congenital heart disease and a monthly case.",
+        "url": "https://www.neocardiolab.com/",
         "kind": "Learning",
         "language": "en"
       },
@@ -50,6 +50,13 @@
     "group": "Haemodynamics & echocardiography",
     "links": [
       {
+        "name": "Neonatal Hemodynamics Research Centre",
+        "text": "International collaborative founded from Toronto (Dr Amish Jain, Mount Sinai Hospital): research, clinical guidelines, reading material and fellowships in neonatal haemodynamics.",
+        "url": "https://neonatalhemodynamics.com/",
+        "kind": "Research",
+        "language": "en"
+      },
+      {
         "name": "ASE guidelines: Targeted neonatal echocardiography and cardiac POCUS",
         "text": "Guidelines and recommendations for targeted neonatal echocardiography and cardiac POCUS in the NICU (American Society of Echocardiography, 2024). PDF.",
         "url": "https://www.asecho.org/wp-content/uploads/2024/04/PIIS0894731723006235.pdf",
@@ -61,13 +68,6 @@
         "text": "Overview of training routes in neonatal haemodynamics and targeted neonatal echocardiography.",
         "url": "https://www.neocardiolab.com/tnecho-and-neonatal-hemodynamics/training-pathways-in-neonatal-hemodynamics",
         "kind": "Learning",
-        "language": "en"
-      },
-      {
-        "name": "Neonatal Hemodynamics Research Centre – Fellowships",
-        "text": "List of neonatal haemodynamics and targeted neonatal echo fellowships worldwide, with contacts.",
-        "url": "https://neonatalhemodynamics.com/index.php/fellowship-opportunities/",
-        "kind": "Training",
         "language": "en"
       }
     ]
@@ -131,6 +131,13 @@
         "name": "ESPR – European Society for Paediatric Research",
         "text": "European society behind jENS and CEPAS, special interest groups and the European School of Neonatology.",
         "url": "https://www.espr.eu/index.php",
+        "kind": "Society",
+        "language": "en"
+      },
+      {
+        "name": "ESPNIC – E-learning and working groups",
+        "text": "European Society of Paediatric and Neonatal Intensive Care: e-learning courses, sections and working groups, including the POCUS Working Group.",
+        "url": "https://edu.espnic.eu/",
         "kind": "Society",
         "language": "en"
       },
