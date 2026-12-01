@@ -60,7 +60,7 @@
    var items=g.links.filter(function(l){return /^https:\/\//.test(l.url)&&(!q||(l.name+' '+l.text+' '+(l.kind||'')+' '+g.group).toLowerCase().indexOf(q)>=0)});
    if(!items.length)return;n+=items.length;
    h+='<h2 id="'+slug(g.group)+'">'+esc(g.group)+'</h2><div class="grid">'+items.map(function(l){
-    return '<a class="card" href="'+esc(l.url)+'" target="_blank" rel="noopener"><h3>'+esc(l.name)+'</h3><p>'+esc(l.text)+'</p><div class="meta">'+(l.kind?'<span class="tag">'+esc(l.kind)+'</span>':'')+(l.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish</span>':'')+'<span class="dom">'+esc(dom(l.url))+' ↗</span></div></a>';
+    return '<a class="card" href="'+esc(l.url)+'" target="_blank" rel="noopener"><h3>'+esc(l.name)+'</h3><p>'+esc(l.text)+'</p><div class="meta">'+(l.kind?'<span class="tag">'+esc(l.kind)+'</span>':'')+(l.language=='sv'?'<span class="tag sv">🇸🇪 Swedish only</span>':'')+'<span class="dom">'+esc(dom(l.url))+' ↗</span></div></a>';
    }).join('')+'</div>';
   });
   $('lk27list').innerHTML=n?h:'<p class="empty">No links match your search.</p>';
