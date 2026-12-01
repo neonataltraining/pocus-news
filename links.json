@@ -327,6 +327,13 @@
         "url": "https://www.barnlakarforeningen.se/",
         "kind": "Society",
         "language": "sv"
+      },
+      {
+        "name": "Janusinfo",
+        "text": "Independent drug information from Region Stockholm's drug committee, including Janusmed amning (medicines and breastfeeding) and Janusmed fosterpåverkan (medicines in pregnancy).",
+        "url": "https://janusinfo.se/",
+        "kind": "Medicines",
+        "language": "sv"
       }
     ]
   }
