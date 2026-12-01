@@ -1,4 +1,4 @@
-"""Build the monthly event-calendar email (HTML for Brevo) from events.json.
+"""Build the event-calendar email (sent every two months) (HTML for Brevo) from events.json.
 Usage: python3 scripts/newsletter.py YYYY-MM-DD OUT.html   (date = send date; shows events from that date to the end of the following month)
 Brevo tags used: {{ contact.FIRSTNAME }}, {{ unsubscribe }}, {{ mirror }}."""
 import json, sys, datetime as dt, html
@@ -45,6 +45,7 @@ for e in feat:
       f'<a href="https://neonataltraining.org/registration" style="display:inline-block;margin-top:10px;background:#2F7D7A;color:#fff;font:700 14px Arial,sans-serif;text-decoration:none;border-radius:5px;padding:9px 16px">Programme and registration</a>'
       '</td></tr></table></td></tr>')
 month_name = f"{MON[send.month-1]} {send.year}"
+range_name = f"{MON[send.month-1]} – {MON[m-1]} {y}" if y == send.year else f"{MON[send.month-1]} {send.year} – {MON[m-1]} {y}"
 doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neonatal event calendar – {month_name}</title></head>
 <body style="margin:0;padding:0;background:#EEF3F3">
 <div style="display:none;max-height:0;overflow:hidden">{len(up)} upcoming courses and conferences in neonatology and neonatal POCUS.</div>
@@ -53,7 +54,7 @@ doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <tr><td style="background:#102A43;padding:26px 28px;text-align:left">
  <div style="font:700 12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#94C5C4">Neonatal Training Gothenburg</div>
  <div style="font:700 26px/1.2 Arial,sans-serif;color:#ffffff;margin-top:6px">Neonatal event calendar</div>
- <div style="font:15px Arial,sans-serif;color:#cfe6e5;margin-top:4px">{month_name}</div></td></tr>
+ <div style="font:15px Arial,sans-serif;color:#cfe6e5;margin-top:4px">{range_name}</div></td></tr>
 <tr><td style="padding:24px 28px 8px;font:15px/1.6 Arial,sans-serif;color:#1F2933">
  Hi {{{{ contact.FIRSTNAME }}}},<br><br>
  Here are the courses, conferences and webinars in neonatology and neonatal POCUS coming up in the next two months. The full list, with filters and calendar downloads, is on our website.
@@ -64,7 +65,7 @@ doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <tr><td style="padding:14px 28px 26px;font:14px/1.6 Arial,sans-serif;color:#3d4b5c;text-align:center">
  Organising a course or conference? <a href="{CAL}" style="color:#2F7D7A;font-weight:700">Add your event</a> and we will include it after checking.</td></tr>
 <tr><td style="background:#F3F8F8;padding:18px 28px;font:12px/1.6 Arial,sans-serif;color:#52606D;text-align:center">
- You get this email because you signed up for the monthly event calendar on neonataltraining.org.<br>
+ You get this email because you signed up for the event calendar on neonataltraining.org.<br>
  Neonatal Training Gothenburg · <a href="mailto:info@neonataltraining.org" style="color:#52606D">info@neonataltraining.org</a><br>
  <a href="{{{{ unsubscribe }}}}" style="color:#2F7D7A">Unsubscribe</a> · <a href="https://neonataltraining.org/privacy" style="color:#2F7D7A">Privacy policy</a> · <a href="{{{{ mirror }}}}" style="color:#2F7D7A">View in browser</a></td></tr>
 </table></td></tr></table></body></html>'''
