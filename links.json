@@ -57,6 +57,34 @@
         "url": "https://www.espr.eu/SIGs/neonatal_cranial_ultrasound_courses.php",
         "kind": "Courses",
         "language": "en"
+      },
+      {
+        "name": "NicuPocus – Lung ultrasound",
+        "text": "Lung ultrasound teaching for the NICU: technique, normal findings and common pathology.",
+        "url": "https://www.nicupocus.com/pocus-lung.html",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "NicuPocus – Lines",
+        "text": "Ultrasound to confirm PICC and umbilical venous catheter tip position.",
+        "url": "https://www.nicupocus.com/pocus-lines.html",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "BEBOP – Neonatal cranial ultrasound",
+        "text": "NHS teaching module on neonatal cranial ultrasound: physics, scanning technique, anatomy and prognostic categories.",
+        "url": "https://bebop.nhs.uk/healthcare-professionals/neurological-examination-assessment/neuroimaging-1-cranial-ultrasound/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "Practical Neonatal Ultrasound",
+        "text": "Paid online courses on neonatal cardiac and head ultrasound.",
+        "url": "https://payhip.com/PracticalNeonatalUltrasound",
+        "kind": "Course (paid)",
+        "language": "en"
       }
     ]
   },
@@ -88,6 +116,13 @@
         "name": "Pediatric Echocardiography (Texas Children's Hospital)",
         "text": "Online learning modules on normal cardiac anatomy, ASD and VSD, a normal fetal anatomy module, and image libraries of congenital and fetal congenital heart disease. Free registration needed for the modules.",
         "url": "https://pedecho.org/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "TnECHO",
+        "text": "Teaching site for targeted neonatal echocardiography (TnECHO) training.",
+        "url": "https://www.tnecho.com/",
         "kind": "Learning",
         "language": "en"
       }
@@ -149,6 +184,48 @@
         "url": "https://talatalksnicu.substack.com/p/issue-21-a-list-of-free-neonatal",
         "kind": "Learning",
         "language": "en"
+      },
+      {
+        "name": "NOTE – Neonatal Online Training and Education",
+        "text": "ESPR online neonatal education programme, run with the University of Southampton.",
+        "url": "https://www.espr.eu/activities-projects/note.php",
+        "kind": "Course",
+        "language": "en"
+      },
+      {
+        "name": "EBNEO – Evidence-Based Neonatology",
+        "text": "Commented reviews of new neonatal research.",
+        "url": "https://ebneo.org/",
+        "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "Cochrane Neonatal",
+        "text": "Systematic reviews in neonatology (now continued within Cochrane's Maternal, Newborn and Child Health group).",
+        "url": "https://neonatal.cochrane.org/",
+        "kind": "Evidence",
+        "language": "en"
+      },
+      {
+        "name": "All Things Neonatal",
+        "text": "Neonatology blog by a Canadian neonatologist, on new evidence and clinical questions.",
+        "url": "https://allthingsneonatal.com/",
+        "kind": "Blog",
+        "language": "en"
+      },
+      {
+        "name": "Canadian Paediatric Society – Newborn medicine",
+        "text": "Position statements and practice points on newborn care.",
+        "url": "https://cps.ca/en/documents/tag/newborn-medicine",
+        "kind": "Guideline",
+        "language": "en"
+      },
+      {
+        "name": "IPOKRaTES Foundation",
+        "text": "Postgraduate seminars in neonatology and paediatrics, with an online seminar library.",
+        "url": "https://ipokrates.info/",
+        "kind": "Course",
+        "language": "en"
       }
     ]
   },
@@ -174,6 +251,13 @@
         "text": "European organisation for newborn health and families of preterm and ill newborns.",
         "url": "https://efcni.org/",
         "kind": "Organisation",
+        "language": "en"
+      },
+      {
+        "name": "UENPS – Halls of knowledge",
+        "text": "Webinar archive of the Union of European Neonatal and Perinatal Societies.",
+        "url": "https://www.uenps.eu/halls-of-knowledge/",
+        "kind": "Webinars",
         "language": "en"
       }
     ]
@@ -207,6 +291,41 @@
         "text": "Course subject description for specialist training (ST) in neonatology.",
         "url": "https://socialstyrelsen.se/kunskapsstod-och-regler/utbildning/kursamnen/sok-kursamne/neonatologi/",
         "kind": "Training",
+        "language": "sv"
+      },
+      {
+        "name": "Neonatal HLR-utbildning",
+        "text": "Swedish neonatal resuscitation (HLR) training: algorithm, materials and knowledge test.",
+        "url": "https://neohlrutbildning.se/",
+        "kind": "Training",
+        "language": "sv"
+      },
+      {
+        "name": "ePed",
+        "text": "Swedish national knowledge base on medicines for children, including neonates.",
+        "url": "https://eped.se/",
+        "kind": "Medicines",
+        "language": "sv"
+      },
+      {
+        "name": "Svensk Barnkardiologisk förening",
+        "text": "Swedish Paediatric Cardiology Society: guidelines and meetings.",
+        "url": "https://sbkf.barnlakarforeningen.se/",
+        "kind": "Society",
+        "language": "sv"
+      },
+      {
+        "name": "Svensk Barnsmärtförening",
+        "text": "Swedish Paediatric Pain Society, including neonatal pain guidelines.",
+        "url": "https://www.svenskbarnsmartforening.se/",
+        "kind": "Society",
+        "language": "sv"
+      },
+      {
+        "name": "Svenska Barnläkarföreningen",
+        "text": "Swedish Paediatric Society: guidelines, courses and news.",
+        "url": "https://www.barnlakarforeningen.se/",
+        "kind": "Society",
         "language": "sv"
       }
     ]
