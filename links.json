@@ -230,6 +230,25 @@
     ]
   },
   {
+    "group": "Podcasts",
+    "links": [
+      {
+        "name": "The Incubator",
+        "text": "Weekly neonatology podcast by Dr Ben Courchia and Dr Daphna Yasova Barbeau: new evidence, journal clubs and interviews for NICU teams.",
+        "url": "https://www.the-incubator.org/",
+        "kind": "Podcast",
+        "language": "en"
+      },
+      {
+        "name": "Neonatology Now (ESN)",
+        "text": "Monthly podcast from the European School of Neonatology (ESPR): Prof Mario Rüdiger interviews experts in perinatal medicine.",
+        "url": "https://esn-education.org/neonatology-now-podcast",
+        "kind": "Podcast",
+        "language": "en"
+      }
+    ]
+  },
+  {
     "group": "Societies & organisations",
     "links": [
       {
