@@ -189,6 +189,13 @@
         "language": "sv"
       },
       {
+        "name": "Svenska Neonatalföreningen – E-learning",
+        "text": "Curated e-learning list for neonatal specialist training: neonatal resuscitation, evidence databases, webinars and guidelines, the NOTE online programme, and POCUS resources (echo, lung, head ultrasound, lines).",
+        "url": "https://neo.barnlakarforeningen.se/utbildning/st-neonatologi/e-learning/",
+        "kind": "Learning",
+        "language": "sv"
+      },
+      {
         "name": "SNQ – Svenskt neonatalt kvalitetsregister",
         "text": "The Swedish Neonatal Quality Register.",
         "url": "https://www.snq.se",
