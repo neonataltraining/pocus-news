@@ -83,6 +83,13 @@
         "url": "https://www.neocardiolab.com/tnecho-and-neonatal-hemodynamics/training-pathways-in-neonatal-hemodynamics",
         "kind": "Learning",
         "language": "en"
+      },
+      {
+        "name": "Pediatric Echocardiography (Texas Children's Hospital)",
+        "text": "Online learning modules on normal cardiac anatomy, ASD and VSD, a normal fetal anatomy module, and image libraries of congenital and fetal congenital heart disease. Free registration needed for the modules.",
+        "url": "https://pedecho.org/",
+        "kind": "Learning",
+        "language": "en"
       }
     ]
   },
