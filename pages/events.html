@@ -63,6 +63,28 @@
 .ev27 .nlf .ck input{width:auto;margin-top:3px;padding:0;flex:none}
 .ev27 .nlf .sm{flex-basis:100%;margin:0;font-size:12.5px;color:#52606D}
 .ev27 .note{font-size:13px;color:#52606D;margin-top:18px}
+.ev27 .vt{display:flex;gap:0;margin:14px 0 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;width:max-content;max-width:100%}
+.ev27 .vt button{font:inherit;font-size:14px;font-weight:700;border:0;background:#fff;color:var(--navy);padding:8px 16px;cursor:pointer}
+.ev27 .vt button.on{background:var(--teal);color:#fff}
+.ev27 .yr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.ev27 .mo{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;min-width:0}
+.ev27 .mo h3{margin:0;font-size:14px;letter-spacing:.6px;text-transform:uppercase;color:#fff;background:var(--navy);padding:7px 10px;display:flex;justify-content:space-between}
+.ev27 .mo h3 span{font-weight:400;color:#cfe6e5;text-transform:none;letter-spacing:0}
+.ev27 .mo.now h3{background:var(--teal)}
+.ev27 .mo ul{list-style:none;margin:0;padding:6px 8px 8px}
+.ev27 .mo li{margin:0;padding:5px 0 5px 8px;border-left:3px solid var(--teal);margin-top:4px;font-size:13.5px;line-height:1.3}
+.ev27 .mo li.pocus{border-left-color:var(--amber)}
+.ev27 .mo li b{color:var(--navy);margin-right:4px;white-space:nowrap}
+.ev27 .mo li a{color:#1F2933;text-decoration:none}
+.ev27 .mo li a:hover{text-decoration:underline;color:var(--teal)}
+.ev27 .mo li small{display:block;color:#52606D;font-size:12px}
+.ev27 .mo .none{color:#9aa5b1;font-size:13px;padding:8px 2px}
+.ev27 .ykey{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#52606D;margin-top:10px}
+.ev27 .ykey i{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--teal);margin-right:5px;vertical-align:-1px}
+.ev27 .ykey i.p{background:var(--amber)}
+@media(max-width:900px){.ev27 .yr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.ev27 .yr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.ev27 .yr{grid-template-columns:1fr}}
 @media(max-width:700px){.ev27 .hero h1{font-size:31px}.ev27 form{grid-template-columns:1fr}.ev27 .dt{flex-basis:60px}.ev27 .dt b{font-size:22px}}
 </style>
 <div class="ev27">
@@ -85,8 +107,10 @@
    <button class="chip" data-t="paediatrics">Paediatrics</button>
    <button class="chip lang" data-lang="sv">🇸🇪 In Swedish</button>
   </div>
+  <div class="vt" role="group" aria-label="View"><button type="button" class="on" data-v="list" aria-pressed="true">List</button><button type="button" data-v="year" aria-pressed="false">Year overview</button></div>
   <p class="count" id="ev27count"></p>
   <div id="ev27list"><p class="empty">Loading events…</p></div>
+  <div id="ev27year" hidden></div>
 
   <div class="nl" id="ev27nl"><div class="nlt"><h3>Event calendar by email</h3><p>Upcoming courses and conferences in neonatology and neonatal POCUS every two months, plus news about our Gothenburg courses. Free, and you can unsubscribe at any time.</p></div>
    <form class="nlf" id="ev27nlf" method="POST" action="https://0b2f98e2.sibforms.com/serve/MUIFAFMS_ch3CqFIF9Dc85I2lgj7jXgR0hy4VKPUlqOyf963Z5doSDeRuuKCdXze3hlnYUUHJAMjfbtXIT_jmGmKVBaqwI0RrRWqyH0Gq8MsXGcq4qfzW0MxV9ZODhszmuKmwSKX7H8LETQhUj4T33Owl5KoIt6TeycupJ_O5rgAKZ1wejMPuwIeCtgmIgeGypxChuEagV8eaqW0Sg==">
@@ -130,7 +154,7 @@
  var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
  var ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
  var TL={pocus:'POCUS & ultrasound',neonatology:'Neonatology',paediatrics:'Paediatrics'};
- var all=[],topic='',lang='';
+ var all=[],topic='',lang='',view='list';
  function $(i){return document.getElementById(i)}
  function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function today(){try{return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
@@ -152,6 +176,25 @@
  }
  function dl(list,name){var b=new Blob([ics(list)],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
  var shown=[];
+ function year(){
+  var t=p(today()),h='',later=0,mons=[];
+  for(var k=0;k<12;k++){var m=(t.m+k)%12,y=t.y+Math.floor((t.m+k)/12);mons.push({y:y,m:m,key:y+'-'+String(m+1).padStart(2,'0'),ev:[]})}
+  var last=mons[11].key;
+  shown.forEach(function(e){
+   var s=e.start.slice(0,7),en=(e.end||e.start).slice(0,7),hit=false;
+   mons.forEach(function(mo){if(s<=mo.key&&en>=mo.key){mo.ev.push(e);hit=true}});
+   if(!hit&&s>last)later++});
+  mons.forEach(function(mo,k){
+   h+='<section class="mo'+(k==0?' now':'')+'"><h3>'+M[mo.m]+' '+mo.y+'<span>'+(mo.ev.length||'')+'</span></h3>';
+   if(!mo.ev.length){h+='<div class="none" style="padding:8px 10px">No events</div></section>';return}
+   h+='<ul>'+mo.ev.map(function(e){
+    var a=p(e.start),b=p(e.end||e.start),u=safeUrl(e.url);
+    var inS=a.y==mo.y&&a.m==mo.m,d2=(b.y==mo.y&&b.m==mo.m)?b.d:'';
+    var dd=(e.end&&e.end!=e.start)?((inS?a.d:'…')+'–'+(d2||'…')):String(a.d);
+    var tt=esc(e.title);
+    return '<li class="'+(e.topic=='pocus'?'pocus':'')+'"><b>'+dd+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+tt+'</a>':tt)+'<small>'+esc(place(e)||e.format||'')+'</small></li>'}).join('')+'</ul></section>'});
+  $('ev27year').innerHTML='<div class="yr">'+h+'</div><div class="ykey"><span><i class="p"></i>POCUS &amp; ultrasound</span><span><i></i>Neonatology and paediatrics</span>'+(later?'<span>+ '+later+' later '+(later==1?'event':'events')+' in the list view</span>':'')+'</div>';
+ }
  function render(){
   var q=$('ev27q').value.trim().toLowerCase(),ty=$('ev27type').value,fm=$('ev27fmt').value;
   shown=all.filter(function(e){
@@ -163,6 +206,8 @@
    if(q&&(e.title+' '+place(e)+' '+(e.organiser||'')).toLowerCase().indexOf(q)<0)return false;
    return true});
   $('ev27count').textContent=shown.length+(shown.length==1?' upcoming event':' upcoming events');
+  $('ev27list').hidden=view!='list';$('ev27year').hidden=view!='year';
+  if(view=='year'){year();return}
   if(!shown.length){$('ev27list').innerHTML='<p class="empty">No events match your search.</p>';return}
   var h='',cur='';
   shown.forEach(function(e,i){var a=p(e.start),k=ML[a.m]+' '+a.y;if(k!=cur){h+=(cur?'</div>':'')+'<h3 class="m">'+k+'</h3><div class="list">';cur=k}h+=card(e,i)});
@@ -174,6 +219,7 @@
   if(t.classList&&t.classList.contains('lang')&&t.closest('#ev27chips')){lang=lang?'':t.getAttribute('data-lang');t.classList.toggle('on',!!lang);render();return}
   if(t.classList&&t.classList.contains('chip')&&t.closest('#ev27chips')){topic=t.getAttribute('data-t');document.querySelectorAll('#ev27chips .chip[data-t]').forEach(function(c){c.classList.toggle('on',c==t)});render()}
  });
+ document.querySelectorAll('.ev27 .vt button').forEach(function(b){b.addEventListener('click',function(){view=b.getAttribute('data-v');document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x==b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});render()})});
  $('ev27ics').addEventListener('click',function(ev){ev.preventDefault();if(all.length)dl(all,'neonatal-events.ics')});
  ['ev27q','ev27type','ev27fmt'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
  fetch(SRC).then(function(r){return r.json()}).then(function(list){
