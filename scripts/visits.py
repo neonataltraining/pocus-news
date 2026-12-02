@@ -10,6 +10,8 @@ from collections import Counter
 VISITS = "https://ntfy.sh/pocus27-visits-d2ea349b"
 SUMMARY = "https://ntfy.sh/pocus27-weekly-d2ea349b"
 REG = "https://ntfy.sh/pocus27-reg-360b059e6c"
+HUB = "https://ntfy.sh/pocus27-hub-efc7475fe3"
+HUBLOG = "data/hub.jsonl"
 LOG = "data/visits.jsonl"
 REGLOG = "data/reg-clicks.jsonl"
 ZI = "/usr/share/zoneinfo/"
@@ -58,6 +60,46 @@ def collect_reg():
             f.write(json.dumps(v, ensure_ascii=False) + "\n")
     print(len(new), "new registration clicks")
 
+def collect_hub():
+    """Neo POCUS Hub: every view of the Events and Useful links pages (once per page per visit) and outgoing link clicks."""
+    seen = {v["id"] for v in load(HUBLOG)}
+    raw = fetch(HUB + "/json?poll=1&since=12h")
+    new = []
+    for line in raw.splitlines():
+        m = json.loads(line)
+        if m.get("event") != "message" or m["id"] in seen:
+            continue
+        msg = m.get("message", "")
+        t = re.search(r"Hub view: (\S+) · from (.+)", msg)
+        if t:
+            new.append({"id": m["id"], "time": m["time"], "kind": "view", "page": t.group(1), "tz": t.group(2).strip()})
+            continue
+        t = re.search(r"Hub click: (\S+) · (\S+) · from (.+)", msg)
+        if t:
+            new.append({"id": m["id"], "time": m["time"], "kind": "click", "page": t.group(1), "site": t.group(2), "tz": t.group(3).strip()})
+    with open(HUBLOG, "a", encoding="utf-8") as f:
+        for v in new:
+            f.write(json.dumps(v, ensure_ascii=False) + "\n")
+    print(len(new), "new hub events")
+
+def hub_lines(since, until, prev_since=None):
+    tz = countries()
+    h = [v for v in load(HUBLOG) if since <= v["time"] < until]
+    views = [v for v in h if v["kind"] == "view"]
+    clicks = [v for v in h if v["kind"] == "click"]
+    pv = Counter(v["page"] for v in views)
+    out = ["", f"NEO POCUS HUB: {len(views)} page views"]
+    if prev_since is not None:
+        before = sum(1 for v in load(HUBLOG) if v["kind"] == "view" and prev_since <= v["time"] < since)
+        out.append(f"Period before: {before} page views")
+    out += [f"Events: {pv['events']}", f"Useful links: {pv['links']}"]
+    if views:
+        out.append("From: " + ", ".join(f"{c} ({k})" for c, k in Counter(tz.get(v["tz"].replace(" ", "_"), v["tz"]) for v in views).most_common(8)))
+    out.append(f"Links clicked: {len(clicks)}")
+    if clicks:
+        out += [f"{site}: {k}" for site, k in Counter(v["site"] for v in clicks).most_common(10)]
+    return out
+
 def collect():
     seen = {v["id"] for v in load()}
     raw = fetch(VISITS + "/json?poll=1&since=12h")
@@ -74,6 +116,7 @@ def collect():
             f.write(json.dumps(v, ensure_ascii=False) + "\n")
     print(len(new), "new visits")
     collect_reg()
+    collect_hub()
 
 def local(v):
     """Visit time in the visitor's own time zone (falls back to Swedish time)."""
@@ -125,6 +168,7 @@ def summary(days=7, start=None, end=None, label="in the last 7 days", title="POC
     if reg:
         rl += [f"{t}: {k}" for t, k in Counter(v["type"] for v in reg).most_common()]
         rl += ["From: " + ", ".join(f"{c} ({k})" for c, k in Counter(tz.get(v["tz"].replace(" ", "_"), v["tz"]) for v in reg).most_common())]
+    rl += hub_lines(since, until, since - (until - since) if start is not None else since - days * 86400)
     body += "\n" + "\n".join(rl)
     print(body)
     req = urllib.request.Request(SUMMARY, data=body.encode(), headers={"Title": title})
