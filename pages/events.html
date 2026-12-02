@@ -24,6 +24,11 @@
 .ev27 .list{display:flex;flex-direction:column;gap:12px}
 .ev27 .card{display:flex;gap:16px;border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:8px;padding:14px 16px;background:#fff}
 .ev27 .card.pocus{border-left-color:var(--amber)}
+.ev27 .card.ours{background:#FFF6E6;border:2px solid var(--amber);border-left-width:6px;box-shadow:0 2px 10px rgba(200,120,20,.15)}
+.ev27 .ourb{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:#fff;background:var(--amber);border-radius:4px;padding:2px 8px;margin:0 0 6px}
+.ev27 .mo li.ours{background:#FFF1DA;border-left:4px solid var(--amber);border-radius:0 6px 6px 0;padding:6px 6px 6px 8px}
+.ev27 .mo li.ours .ourb{display:block;width:max-content;font-size:10.5px;margin-bottom:3px}
+.ev27 .mo li.ours a{font-weight:700}
 .ev27 .dt{flex:0 0 74px;text-align:center;background:var(--soft);border-radius:6px;padding:8px 4px;align-self:flex-start}
 .ev27 .dt b{display:block;font-size:26px;color:var(--navy);line-height:1}
 .ev27 .dt span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--teal);font-weight:700;margin-top:3px}
@@ -166,7 +171,7 @@
  function card(e,i){
   var a=p(e.start),u=safeUrl(e.url),fm=e.format||'';
   var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'')+(e.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish language</span>':'');
-  return '<article class="card'+(e.topic=='pocus'?' pocus':'')+'"><div class="dt"><b>'+a.d+'</b><span>'+M[a.m]+' '+String(a.y).slice(2)+'</span></div><div class="bd"><h4>'+esc(e.title)+'</h4><div class="meta">'+esc(range(e.start,e.end))+(place(e)?' · '+esc(place(e)):'')+(e.organiser?' · '+esc(e.organiser):'')+'</div>'+(e.text?'<div class="meta" style="margin-top:4px">'+esc(e.text)+'</div>':'')+'<div class="tags">'+tags+'</div><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Event website →</a>':'')+'<a data-ics="'+i+'">Add to my calendar</a></div></div></article>';
+  return '<article class="card'+(e.topic=='pocus'?' pocus':'')+(e.featured?' ours':'')+'"><div class="dt"><b>'+a.d+'</b><span>'+M[a.m]+' '+String(a.y).slice(2)+'</span></div><div class="bd">'+(e.featured?'<span class="ourb">★ Our course</span>':'')+'<h4>'+esc(e.title)+'</h4><div class="meta">'+esc(range(e.start,e.end))+(place(e)?' · '+esc(place(e)):'')+(e.organiser?' · '+esc(e.organiser):'')+'</div>'+(e.text?'<div class="meta" style="margin-top:4px">'+esc(e.text)+'</div>':'')+'<div class="tags">'+tags+'</div><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Event website →</a>':'')+'<a data-ics="'+i+'">Add to my calendar</a></div></div></article>';
  }
  function icsDate(d,add){var x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+(add||0));return x.toISOString().slice(0,10).replace(/-/g,'')}
  function icsTxt(t){return String(t||'').replace(/\\/g,'\\\\').replace(/[,;]/g,function(c){return '\\'+c}).replace(/\n/g,'\\n')}
@@ -194,7 +199,7 @@
     var inS=a.y==mo.y&&a.m==mo.m,d2=(b.y==mo.y&&b.m==mo.m)?b.d:'';
     var dd=(e.end&&e.end!=e.start)?((inS?a.d:'…')+'–'+(d2||'…')):String(a.d);
     var tt=esc(e.title);
-    return '<li class="'+(e.topic=='pocus'?'pocus':'')+'"><b>'+dd+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+tt+'</a>':tt)+'<small>'+(e.language=='sv'?'<span class="svl">🇸🇪 In Swedish</span> · ':'')+esc(place(e)||e.format||'')+'</small></li>'}).join('')+'</ul></section>'});
+    return '<li class="'+(e.topic=='pocus'?'pocus':'')+(e.featured?' ours':'')+'">'+(e.featured?'<span class="ourb">★ Our course</span>':'')+'<b>'+dd+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+tt+'</a>':tt)+'<small>'+(e.language=='sv'?'<span class="svl">🇸🇪 In Swedish</span> · ':'')+esc(place(e)||e.format||'')+'</small></li>'}).join('')+'</ul></section>'});
   $('ev27year').innerHTML='<div class="yr">'+h+'</div><div class="ykey"><span><i class="p"></i>POCUS &amp; ultrasound</span><span><i></i>Neonatology and paediatrics</span>'+(shown.some(function(e){return e.language=='sv'})?'<span>🇸🇪 Held in Swedish language</span>':'')+(later?'<span>+ '+later+' later '+(later==1?'event':'events')+' in the list view</span>':'')+'</div>';
  }
  function render(){
