@@ -179,8 +179,9 @@
  var shown=[];
  function year(){
   var t=p(today()),h='',later=0,mons=[];
-  for(var k=0;k<12;k++){var m=(t.m+k)%12,y=t.y+Math.floor((t.m+k)/12);mons.push({y:y,m:m,key:y+'-'+String(m+1).padStart(2,'0'),ev:[]})}
-  var last=mons[11].key;
+  var n=12;shown.forEach(function(e){var b=p(e.end||e.start),d=(b.y-t.y)*12+b.m-t.m+1;if(d>n)n=d});n=Math.min(n,36);
+  for(var k=0;k<n;k++){var m=(t.m+k)%12,y=t.y+Math.floor((t.m+k)/12);mons.push({y:y,m:m,key:y+'-'+String(m+1).padStart(2,'0'),ev:[]})}
+  var last=mons[mons.length-1].key;
   shown.forEach(function(e){
    var s=e.start.slice(0,7),en=(e.end||e.start).slice(0,7),hit=false;
    mons.forEach(function(mo){if(s<=mo.key&&en>=mo.key){mo.ev.push(e);hit=true}});
