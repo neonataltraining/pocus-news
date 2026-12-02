@@ -2,6 +2,7 @@
 
 collect: read the last 12 h of the visits topic and add new ones to data/visits.jsonl
 summary: count the last 7 days by country and push one message to the summary topic
+monthly: same for the previous calendar month, with the month before for comparison
 """
 import json, os, re, sys, time, urllib.request
 from collections import Counter
@@ -87,12 +88,13 @@ def local(v):
 def bar(n, top):
     return "\u2588" * max(1, round(8 * n / top)) if n else ""
 
-def summary(days=7):
+def summary(days=7, start=None, end=None, label="in the last 7 days", title="POCUS 2027 website: weekly visitors", extra=""):
     tz = countries()
-    since = time.time() - days * 86400
-    week = [v for v in load() if v["time"] >= since]
+    since = start if start is not None else time.time() - days * 86400
+    until = end if end is not None else time.time() + 1
+    week = [v for v in load() if since <= v["time"] < until]
     if not week:
-        body = "No visits in the last 7 days."
+        body = f"No visits {label}."
     else:
         by = Counter(tz.get(v["tz"].replace(" ", "_"), v["tz"]) for v in week)
         times = [local(v) for v in week]
@@ -101,26 +103,51 @@ def summary(days=7):
         slots = [("Night 00-06", 0, 6), ("Morning 06-12", 6, 12), ("Afternoon 12-18", 12, 18), ("Evening 18-24", 18, 24)]
         sl = Counter(next(n for n, a, b in slots if a <= t.hour < b) for t in times)
         pages = Counter(v["page"] for v in week)
-        lines = [f"{len(week)} visits in the last 7 days", "", "COUNTRY"]
-        lines += [f"{c}: {k}" for c, k in by.most_common()]
+        lines = [f"{len(week)} visits {label}"] + ([extra] if extra else []) + ["", "COUNTRY"]
+        top_c = by.most_common() if start is None else by.most_common(15)
+        lines += [f"{c}: {k}" for c, k in top_c]
+        rest = sum(by.values()) - sum(k for c, k in top_c)
+        if rest:
+            lines += [f"Other countries: {rest}"]
         lines += ["", "DAY OF THE WEEK"]
         top = max(wd.values())
         lines += [f"{names[d]}: {wd[d]} {bar(wd[d], top)}" for d in range(7)]
         lines += ["", "TIME OF DAY (visitor's local time)"]
         top = max(sl.values())
         lines += [f"{n}: {sl[n]} {bar(sl[n], top)}" for n, a, b in slots]
-        lines += ["", "First page: " + ", ".join(f"{p} ({k})" for p, k in pages.most_common(3))]
+        if start is None:
+            lines += ["", "First page: " + ", ".join(f"{p} ({k})" for p, k in pages.most_common(3))]
+        else:
+            lines += ["", "FIRST PAGE"] + [f"{p}: {k}" for p, k in pages.most_common()]
         body = "\n".join(lines)
-    reg = [v for v in load(REGLOG) if v["time"] >= since]
+    reg = [v for v in load(REGLOG) if since <= v["time"] < until]
     rl = ["", f"REGISTRATION CLICKS: {len(reg)}"]
     if reg:
         rl += [f"{t}: {k}" for t, k in Counter(v["type"] for v in reg).most_common()]
         rl += ["From: " + ", ".join(f"{c} ({k})" for c, k in Counter(tz.get(v["tz"].replace(" ", "_"), v["tz"]) for v in reg).most_common())]
     body += "\n" + "\n".join(rl)
     print(body)
-    req = urllib.request.Request(SUMMARY, data=body.encode(), headers={"Title": "POCUS 2027 website: weekly visitors"})
+    req = urllib.request.Request(SUMMARY, data=body.encode(), headers={"Title": title})
     urllib.request.urlopen(req, timeout=30)
     open("data/last-summary.txt", "w").write(time.strftime("%Y-%m-%d %H:%M UTC\n", time.gmtime()))
 
+def monthly():
+    """Summary of the previous calendar month (Swedish time), compared with the month before."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    se = ZoneInfo("Europe/Stockholm")
+    now = datetime.now(se)
+    def first(y, m):
+        return datetime(y, m, 1, tzinfo=se)
+    def back(y, m):
+        return (y - 1, 12) if m == 1 else (y, m - 1)
+    y, m = back(now.year, now.month)
+    py, pm = back(y, m)
+    start, end, pstart = first(y, m).timestamp(), first(now.year, now.month).timestamp(), first(py, pm).timestamp()
+    prev = sum(1 for v in load() if pstart <= v["time"] < start)
+    name = first(y, m).strftime("%B %Y")
+    summary(start=start, end=end, label=f"in {name}", title=f"POCUS 2027 website: {name}",
+            extra=f"{first(py, pm).strftime('%B')}: {prev} visits")
+
 if __name__ == "__main__":
-    {"collect": collect, "summary": summary}[sys.argv[1]]()
+    {"collect": collect, "summary": summary, "monthly": monthly}[sys.argv[1]]()
