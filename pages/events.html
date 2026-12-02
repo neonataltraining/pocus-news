@@ -95,7 +95,7 @@
     <button class="btn" type="submit">Sign up</button>
     <label class="ck"><input type="checkbox" name="OPT_IN" value="1" required> I agree to receive the event calendar (every two months) and news about Neonatal Training courses by email. I can unsubscribe at any time.</label>
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><input type="hidden" name="locale" value="en">
-    <p class="sm">You will get an email to confirm your sign-up. Emails are sent with Brevo. See our <a href="https://neonataltraining.org/privacy" target="_top">privacy policy</a>.</p>
+    <p class="sm">You will get an email to confirm your sign-up. If the confirmation link is blocked on your work computer, open the email on your phone. Emails are sent with Brevo. See our <a href="https://neonataltraining.org/privacy" target="_top">privacy policy</a>.</p>
     <p class="sm msg" id="ev27nlmsg" role="status"></p>
    </form></div>
 
@@ -203,6 +203,6 @@ if(!f.checkValidity()){f.reportValidity&&f.reportValidity();return}
 if(f.email_address_check.value)return;
 var b=f.querySelector('button');b.disabled=true;m.className='sm msg';m.textContent='Sending…';
 fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))}).then(function(){
-m.className='sm msg ok';m.textContent='Thank you! Please check your inbox and click the link in our email to confirm your sign-up.';f.reset();b.disabled=false})
+m.className='sm msg ok';m.textContent='Thank you! Please check your inbox and click the link in our email to confirm your sign-up. If the link is blocked on your work computer, open the email on your phone.';f.reset();b.disabled=false})
 .catch(function(){m.className='sm msg err';m.textContent='Something went wrong. Please try again, or email us and we will add you.';b.disabled=false})})})();</script>
 <p class="ft27" style="font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:13px;color:#52606D;text-align:center;margin:0;padding:14px 16px 18px;background:#fff"><a href="https://neonataltraining.org/privacy" target="_top" style="color:#2F7D7A">Privacy policy</a> · <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#110;&#101;&#111;&#110;&#97;&#116;&#97;&#108;&#116;&#114;&#97;&#105;&#110;&#105;&#110;&#103;&#46;&#111;&#114;&#103;" style="color:#2F7D7A">Contact</a></p>
