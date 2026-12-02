@@ -155,7 +155,7 @@
  var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
  var ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
  var TL={pocus:'POCUS & ultrasound',neonatology:'Neonatology',paediatrics:'Paediatrics'};
- var all=[],topic='',lang='',view=(window.matchMedia&&window.matchMedia('(min-width:700px)').matches)?'year':'list';
+ var all=[],topic='',lang='',view='list';try{if(localStorage.getItem('ev27view')=='year')view='year'}catch(x){}
  function $(i){return document.getElementById(i)}
  function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function today(){try{return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
@@ -221,7 +221,7 @@
   if(t.classList&&t.classList.contains('lang')&&t.closest('#ev27chips')){lang=lang?'':t.getAttribute('data-lang');t.classList.toggle('on',!!lang);render();return}
   if(t.classList&&t.classList.contains('chip')&&t.closest('#ev27chips')){topic=t.getAttribute('data-t');document.querySelectorAll('#ev27chips .chip[data-t]').forEach(function(c){c.classList.toggle('on',c==t)});render()}
  });
- document.querySelectorAll('.ev27 .vt button').forEach(function(b){b.addEventListener('click',function(){view=b.getAttribute('data-v');document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x==b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});render()})});
+ document.querySelectorAll('.ev27 .vt button').forEach(function(b){b.addEventListener('click',function(){view=b.getAttribute('data-v');try{localStorage.setItem('ev27view',view)}catch(x){}document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x==b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});render()})});
  document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x.getAttribute('data-v')==view;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
  $('ev27ics').addEventListener('click',function(ev){ev.preventDefault();if(all.length)dl(all,'neonatal-events.ics')});
  ['ev27q','ev27type','ev27fmt'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
