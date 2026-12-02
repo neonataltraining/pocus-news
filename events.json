@@ -142,6 +142,20 @@
     "source": "web"
   },
   {
+    "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "course",
+    "topic": "pocus",
+    "organiser": "ESPR EurUS.Brain SIG",
+    "url": "https://www.espr.eu/SIGs/neonatal_cranial_ultrasound_courses.php",
+    "added": "2026-12-02",
+    "source": "web"
+  },
+  {
     "title": "AAP Workshop on Neonatal-Perinatal Practice Strategies",
     "start": "2027-02-05",
     "end": "2027-02-07",
@@ -323,6 +337,20 @@
     "organiser": "Pediatric Academic Societies",
     "url": "https://www.pas-meeting.org/",
     "added": "2026-11-30",
+    "source": "web"
+  },
+  {
+    "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
+    "start": "2027-06-05",
+    "end": "2027-06-05",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "course",
+    "topic": "pocus",
+    "organiser": "ESPR EurUS.Brain SIG",
+    "url": "https://www.espr.eu/SIGs/neonatal_cranial_ultrasound_courses.php",
+    "added": "2026-12-02",
     "source": "web"
   },
   {

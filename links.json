@@ -85,6 +85,20 @@
         "url": "https://payhip.com/PracticalNeonatalUltrasound",
         "kind": "Course (paid)",
         "language": "en"
+      },
+      {
+        "name": "Neonatal Cranial Ultrasonography – free online course (Calgary)",
+        "text": "Free self-paced online course from the Calgary Newborn Neuro-Intensive Care Program: 10 lessons, 1.5 hours of video, 5 hours RCPSC credits.",
+        "url": "https://nncceducation.thinkific.com/courses/cranial-ultrasound",
+        "kind": "Course (online)",
+        "language": "en"
+      },
+      {
+        "name": "SCAN – Cranial Sonographic Clinical Assessment of the Newborn",
+        "text": "Online neonatal cranial ultrasound course with video modules, reading and quizzes.",
+        "url": "https://scaneducation.thinkific.com/courses/Cranial-Sonographic-Clinical-Assessment-of-the-Newborn",
+        "kind": "Course (online)",
+        "language": "en"
       }
     ]
   },
@@ -124,6 +138,20 @@
         "text": "Teaching site for targeted neonatal echocardiography (TnECHO) training.",
         "url": "https://www.tnecho.com/",
         "kind": "Learning",
+        "language": "en"
+      },
+      {
+        "name": "ESPR NPE Training Academy",
+        "text": "European structured and accredited training pathway in neonatologist-performed echocardiography (NPE): introductory, basic and advanced courses, e-portfolio and final assessment.",
+        "url": "https://www.espr.eu/activities-projects/neonatologist_performed_echocardiography.php",
+        "kind": "Training",
+        "language": "en"
+      },
+      {
+        "name": "Neonatal haemodynamics and TnECHO fellowships",
+        "text": "Directory of neonatal haemodynamics and targeted neonatal echocardiography fellowship programmes worldwide, with contact details.",
+        "url": "https://neonatalhemodynamics.com/index.php/fellowship-opportunities/",
+        "kind": "Training",
         "language": "en"
       }
     ]
