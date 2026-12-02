@@ -231,6 +231,8 @@
   var f=all.filter(function(e){return e.featured});
   $('ev27feat').innerHTML=f.map(card).join('');
   render();
+  try{var g=all.map(function(e){var on=e.format=='online',o={'@type':'Event',name:e.title,startDate:e.start,endDate:e.end||e.start,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/'+(on?'Online':e.format=='hybrid'?'Mixed':'Offline')+'EventAttendanceMode',location:on?{'@type':'VirtualLocation',url:e.url}:{'@type':'Place',name:place(e)||e.country,address:{'@type':'PostalAddress',addressLocality:e.city||undefined,addressCountry:e.country}},url:e.url,description:(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+' in '+(TL[e.topic]||e.topic)+(e.language=='sv'?' (in Swedish)':'')};if(e.organiser)o.organizer={'@type':'Organization',name:e.organiser};return o});
+   var ld=document.createElement('script');ld.type='application/ld+json';ld.id='ev27ld';ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':g});var hd=document.head||document.body,old=document.getElementById('ev27ld');if(old)old.remove();hd.appendChild(ld)}catch(x){}
  }).catch(function(){$('ev27list').innerHTML='<p class="empty">The calendar could not be loaded right now. Please try again later.</p>'});
  $('ev27form').addEventListener('submit',function(ev){
   ev.preventDefault();var f=ev.target,m=$('ev27msg'),d={};
