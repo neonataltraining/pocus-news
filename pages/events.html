@@ -35,6 +35,7 @@
 .ev27 .tag.p{background:#FCEFD8;color:#8a5a08}
 .ev27 .tag.o{background:#E6EEF8;color:#24476b}
 .ev27 .tag.sv{background:#FFF4C2;color:#004B87}
+.ev27 .svl{font-weight:700;color:#004B87;background:#FFF4C2;border-radius:3px;padding:0 4px}
 .ev27 .chip.lang{margin-left:auto}
 .ev27 .chip.lang.on{background:#004B87;border-color:#004B87;color:#FECC02}
 .ev27 .act{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
@@ -164,7 +165,7 @@
  function safeUrl(u){return /^https:\/\//.test(u||'')?u:''}
  function card(e,i){
   var a=p(e.start),u=safeUrl(e.url),fm=e.format||'';
-  var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'')+(e.language=='sv'?'<span class="tag sv">🇸🇪 Swedish-speaking</span>':'');
+  var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'')+(e.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish language</span>':'');
   return '<article class="card'+(e.topic=='pocus'?' pocus':'')+'"><div class="dt"><b>'+a.d+'</b><span>'+M[a.m]+' '+String(a.y).slice(2)+'</span></div><div class="bd"><h4>'+esc(e.title)+'</h4><div class="meta">'+esc(range(e.start,e.end))+(place(e)?' · '+esc(place(e)):'')+(e.organiser?' · '+esc(e.organiser):'')+'</div>'+(e.text?'<div class="meta" style="margin-top:4px">'+esc(e.text)+'</div>':'')+'<div class="tags">'+tags+'</div><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Event website →</a>':'')+'<a data-ics="'+i+'">Add to my calendar</a></div></div></article>';
  }
  function icsDate(d,add){var x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+(add||0));return x.toISOString().slice(0,10).replace(/-/g,'')}
@@ -192,8 +193,8 @@
     var inS=a.y==mo.y&&a.m==mo.m,d2=(b.y==mo.y&&b.m==mo.m)?b.d:'';
     var dd=(e.end&&e.end!=e.start)?((inS?a.d:'…')+'–'+(d2||'…')):String(a.d);
     var tt=esc(e.title);
-    return '<li class="'+(e.topic=='pocus'?'pocus':'')+'"><b>'+dd+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+tt+'</a>':tt)+'<small>'+esc(place(e)||e.format||'')+'</small></li>'}).join('')+'</ul></section>'});
-  $('ev27year').innerHTML='<div class="yr">'+h+'</div><div class="ykey"><span><i class="p"></i>POCUS &amp; ultrasound</span><span><i></i>Neonatology and paediatrics</span>'+(later?'<span>+ '+later+' later '+(later==1?'event':'events')+' in the list view</span>':'')+'</div>';
+    return '<li class="'+(e.topic=='pocus'?'pocus':'')+'"><b>'+dd+'</b>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+tt+'</a>':tt)+'<small>'+(e.language=='sv'?'<span class="svl">🇸🇪 In Swedish</span> · ':'')+esc(place(e)||e.format||'')+'</small></li>'}).join('')+'</ul></section>'});
+  $('ev27year').innerHTML='<div class="yr">'+h+'</div><div class="ykey"><span><i class="p"></i>POCUS &amp; ultrasound</span><span><i></i>Neonatology and paediatrics</span>'+(shown.some(function(e){return e.language=='sv'})?'<span>🇸🇪 Held in Swedish language</span>':'')+(later?'<span>+ '+later+' later '+(later==1?'event':'events')+' in the list view</span>':'')+'</div>';
  }
  function render(){
   var q=$('ev27q').value.trim().toLowerCase(),ty=$('ev27type').value,fm=$('ev27fmt').value;
