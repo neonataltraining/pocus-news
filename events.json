@@ -1,20 +1,5 @@
 [
   {
-    "title": "Neonatal Hemodynamics & POCUS 2027 – 7th International Course",
-    "start": "2027-05-31",
-    "end": "2027-06-03",
-    "city": "Gothenburg",
-    "country": "Sweden",
-    "format": "hybrid",
-    "type": "course",
-    "topic": "pocus",
-    "organiser": "Neonatal Training Gothenburg",
-    "url": "https://neonataltraining.org/registration",
-    "added": "2026-11-30",
-    "source": "ours",
-    "featured": true
-  },
-  {
     "title": "NeoHeart 2026",
     "start": "2026-12-02",
     "end": "2026-12-05",
@@ -41,6 +26,20 @@
     "url": "https://neo.barnlakarforeningen.se/kalender/controversies-in-neonatal-pharmacology/",
     "added": "2026-11-30",
     "source": "neonatalforeningen"
+  },
+  {
+    "title": "Overcoming the Challenges of Infection Prevention in Neonatal Care Units (webinar)",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "webinar",
+    "topic": "neonatology",
+    "organiser": "EU-JAMRAI 2 with EUCIC, ESGNI and NeoIPC",
+    "url": "https://99nicu.org/events/event/446-overcoming-the-challenges-of-infection-prevention-in-neonatal-care-units/",
+    "added": "2026-12-03",
+    "source": "99nicu"
   },
   {
     "title": "Hot Topics in Neonatology 2026",
@@ -70,6 +69,20 @@
     "added": "2026-11-30",
     "source": "neonatalforeningen",
     "language": "sv"
+  },
+  {
+    "title": "The Preterm PUFA Gap: what is it and can it be bridged? (webinar)",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "webinar",
+    "topic": "neonatology",
+    "organiser": "Neobiomics",
+    "url": "https://99nicu.org/events/event/445-the-preterm-pufa-gap-what-is-it-and-can-it-be-bridged/",
+    "added": "2026-12-03",
+    "source": "99nicu"
   },
   {
     "title": "SHINE Neonatology Conference",
@@ -240,6 +253,20 @@
     "source": "web"
   },
   {
+    "title": "Neonatal Ultrasound Course 2027: Why, how and when an ultrasound image?",
+    "start": "2027-03-15",
+    "end": "2027-03-18",
+    "city": "",
+    "country": "",
+    "format": "online",
+    "type": "course",
+    "topic": "pocus",
+    "organiser": "AOU Careggi Florence (dir. A. La Torre) / AIM Group",
+    "url": "https://web.aimgroupinternational.com/2027/ultrasound/",
+    "added": "2026-12-03",
+    "source": "99nicu"
+  },
+  {
     "title": "Neonatala transporter – Nationell konferens",
     "start": "2027-03-16",
     "end": "2027-03-17",
@@ -367,6 +394,21 @@
     "url": "https://www.pas-meeting.org/",
     "added": "2026-11-30",
     "source": "web"
+  },
+  {
+    "title": "Neonatal Hemodynamics & POCUS 2027 – 7th International Course",
+    "start": "2027-05-31",
+    "end": "2027-06-03",
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "format": "hybrid",
+    "type": "course",
+    "topic": "pocus",
+    "organiser": "Neonatal Training Gothenburg",
+    "url": "https://neonataltraining.org/registration",
+    "added": "2026-11-30",
+    "source": "ours",
+    "featured": true
   },
   {
     "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
