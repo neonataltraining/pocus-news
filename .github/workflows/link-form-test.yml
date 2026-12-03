@@ -1,0 +1,8 @@
+name: Link form test (temporary)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -X POST https://ntfy.sh/pocus27-links-7c41e9a2d5 -H "Origin: https://neonataltraining.org" -H "Title: Link suggestion: TEST from Claude" -H "Tags: link" -H "Click: https://example.org/test" --data-binary $'LINK {"name":"TEST from Claude - please ignore","url":"https://example.org/test","why":"Test of the Suggest a link form","from":"Claude","email":""}\n\nNew link suggestion for the Useful links page (TEST)'
