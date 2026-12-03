@@ -27,6 +27,18 @@
 .lk27 .box h3{margin:0 0 6px;color:var(--navy);font-size:19px}
 .lk27 .box p{margin:0 0 12px;color:#3d4b5c;font-size:15px}
 .lk27 .btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:10px 16px;font-size:15px}
+.lk27 button.btn{border:0;cursor:pointer;font-family:inherit}
+.lk27 #lk27form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.lk27 #lk27form[hidden]{display:none}
+.lk27 #lk27form label{display:flex;flex-direction:column;font-size:14px;font-weight:700;color:var(--navy);gap:4px}
+.lk27 #lk27form .full{grid-column:1/-1}
+.lk27 #lk27form input,.lk27 #lk27form textarea{font:inherit;font-weight:400;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#1F2933;width:100%;box-sizing:border-box}
+.lk27 #lk27form textarea{min-height:80px;resize:vertical}
+.lk27 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lk27 .msg{grid-column:1/-1;font-size:15px;margin:0}
+.lk27 .msg.ok{color:#1d6b3a;font-weight:700}
+.lk27 .msg.err{color:#a3261b;font-weight:700}
+@media(max-width:600px){.lk27 #lk27form{grid-template-columns:1fr}}
 .lk27 .note{font-size:13px;color:#52606D;margin-top:18px}
 @media(max-width:700px){.lk27 .hero h1{font-size:31px}.lk27 .cta{grid-template-columns:1fr}}
 </style>
@@ -41,7 +53,18 @@
   <div id="lk27list"><p class="empty">Loading links…</p></div>
   <div class="cta">
    <div class="box"><h3>Courses and conferences</h3><p>Upcoming courses and congresses in neonatology and neonatal POCUS around the world.</p><a class="btn" href="https://neonataltraining.org/event-calendar" target="_top">Event calendar →</a></div>
-   <div class="box"><h3>Know a good resource?</h3><p>Send us a website, guideline or learning resource that colleagues would find useful.</p><a class="btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#110;&#101;&#111;&#110;&#97;&#116;&#97;&#108;&#116;&#114;&#97;&#105;&#110;&#105;&#110;&#103;&#46;&#111;&#114;&#103;?subject=Link%20suggestion">Suggest a link</a></div>
+   <div class="box" id="lk27sug"><h3>Know a good resource?</h3><p>Send us a website, guideline or learning resource that colleagues would find useful. We check every suggestion before it is added.</p>
+    <button type="button" class="btn" id="lk27open" aria-expanded="false" aria-controls="lk27form">Suggest a link</button>
+    <form id="lk27form" hidden novalidate>
+     <label class="full">Link (web address) *<input name="url" type="url" required placeholder="https://"></label>
+     <label class="full">Name of the resource *<input name="name" required maxlength="150"></label>
+     <label class="full">Why is it useful? (optional)<textarea name="why" maxlength="800"></textarea></label>
+     <label>Your name (optional)<input name="from" maxlength="100" autocomplete="name"></label>
+     <label>Your email (optional)<input name="email" type="email" maxlength="150" autocomplete="email"></label>
+     <div class="hp" aria-hidden="true"><label>Leave empty<input name="website2" tabindex="-1" autocomplete="off"></label></div>
+     <div class="full"><button type="submit" class="btn">Send suggestion</button></div>
+     <p class="msg" id="lk27msg" role="status"></p>
+    </form></div>
   </div>
   <p class="note">The links lead to external websites. We are not responsible for their content. Links are checked regularly.</p>
  </div>
@@ -73,6 +96,18 @@
  $('lk27q').addEventListener('input',render);
 })();
 </script>
+<script>(function(){
+ var T='https://ntfy.sh/pocus27-links-7c41e9a2d5',TO='info@neonataltraining.org';
+ var f=document.getElementById('lk27form'),o=document.getElementById('lk27open'),m=document.getElementById('lk27msg');if(!f||!o)return;
+ o.addEventListener('click',function(){f.hidden=!f.hidden;o.setAttribute('aria-expanded',!f.hidden);if(!f.hidden)f.querySelector('input').focus()});
+ f.addEventListener('submit',function(ev){ev.preventDefault();var d={};new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});
+  if(d.website2){m.className='msg ok';m.textContent='Thank you!';f.reset();return}
+  if(!/^https?:\/\/\S+\.\S+/.test(d.url)||!d.name){m.className='msg err';m.textContent='Please give the web address (starting with https://) and the name of the resource.';return}
+  var b=f.querySelector('button[type=submit]');b.disabled=true;m.className='msg';m.textContent='Sending…';
+  var body='LINK '+JSON.stringify({name:d.name,url:d.url,why:d.why||'',from:d.from||'',email:d.email||''})+'\n\nNew link suggestion for the Useful links page\n\nName: '+d.name+'\nLink: '+d.url+'\nWhy useful: '+(d.why||'-')+'\n\nFrom: '+(d.from||'-')+'\nEmail: '+(d.email||'-');
+  fetch(T,{method:'POST',headers:{'Title':'Link suggestion: '+d.name.replace(/[\u2013\u2014]/g,'-').replace(/[^\x20-\x7E]/g,'').slice(0,80),'Tags':'link','Click':d.url.replace(/[^\x20-\x7E]/g,'')},body:body}).then(function(r){if(!r.ok)throw 0;m.className='msg ok';m.textContent='Thank you! We will check the link and add it if it fits, usually within a few days.';f.reset();b.disabled=false})
+  .catch(function(){b.disabled=false;m.className='msg err';m.innerHTML='Sorry, sending failed. Please email the link to <a href="mailto:'+TO+'?subject=Link%20suggestion">'+TO+'</a>.'})});
+})();</script>
 <script>(function(){var H='https://ntfy.sh/pocus27-hub-efc7475fe3',P='links',r=document.currentScript.parentNode;function tz(){try{return(Intl.DateTimeFormat().resolvedOptions().timeZone||'?').replace(/_/g,' ')}catch(e){return '?'}}function b(t){try{navigator.sendBeacon(H,new Blob([t],{type:'text/plain'}))}catch(e){}}try{if(!sessionStorage.getItem('nt27h_'+P)){sessionStorage.setItem('nt27h_'+P,'1');b('Hub view: '+P+' · from '+tz())}}catch(e){}r.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a||/neonataltraining\.org/.test(a.hostname))return;b('Hub click: '+P+' · '+a.hostname.replace(/^www\./,'')+' · from '+tz())},true)})();</script>
 <script>(function(){try{if(sessionStorage.getItem('nt27v'))return;sessionStorage.setItem('nt27v','1');var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'?').replace(/_/g,' ');navigator.sendBeacon('https://ntfy.sh/pocus27-visits-d2ea349b',new Blob(['Visitor from '+tz+' · language '+(navigator.language||'?')+' · first page: links'],{type:'text/plain'}))}catch(e){}})();</script>
 

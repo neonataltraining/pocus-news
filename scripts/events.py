@@ -4,6 +4,8 @@ collect: read the last 12 h of the event-submission topic on ntfy and add new
          suggestions to data/event-submissions.jsonl with status "pending".
          They are reviewed (checked against the organiser's website) before
          anything is added to events.json.
+links:   same for the "Suggest a link" form on the Useful links page
+         (data/link-suggestions.jsonl); reviewed before anything goes in links.json.
 ics:     write events.ics (calendar feed people can subscribe to) from events.json.
 """
 import json, os, re, sys, time, urllib.request, datetime
@@ -51,6 +53,29 @@ def collect():
             f.write(json.dumps(s, ensure_ascii=False) + "\n")
     print(len(new), "new event suggestions")
 
+LINKTOPIC = "https://ntfy.sh/pocus27-links-7c41e9a2d5"
+LINKQUEUE = "data/link-suggestions.jsonl"
+
+def links():
+    old = [json.loads(l) for l in open(LINKQUEUE, encoding="utf-8") if l.strip()] if os.path.exists(LINKQUEUE) else []
+    seen = {s["id"] for s in old}
+    new = []
+    for line in fetch(LINKTOPIC + "/json?poll=1&since=12h").splitlines():
+        m = json.loads(line)
+        msg = m.get("message", "")
+        if m.get("event") != "message" or m["id"] in seen or not msg.startswith("LINK "):
+            continue
+        try:
+            d = json.loads(msg[5:].split("\n", 1)[0])
+        except ValueError:
+            continue
+        ln = {k: clean(d.get(k), n) for k, n in [("name", 150), ("url", 300), ("why", 800), ("from", 100), ("email", 150)]}
+        new.append({"id": m["id"], "received": m["time"], "status": "pending", "link": ln})
+    with open(LINKQUEUE, "a", encoding="utf-8") as f:
+        for s in new:
+            f.write(json.dumps(s, ensure_ascii=False) + "\n")
+    print(len(new), "new link suggestions")
+
 def esc(t):
     return str(t or "").replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
 
@@ -82,4 +107,4 @@ def ics():
     print(len(events), "events written to events.ics")
 
 if __name__ == "__main__":
-    {"collect": collect, "ics": ics}[sys.argv[1]]()
+    {"collect": collect, "links": links, "ics": ics}[sys.argv[1]]()
