@@ -11,7 +11,9 @@
     "organiser": "NeoHeart Society",
     "url": "https://neoheartsociety.org/NeoHeart-2026",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 29.95,
+    "lon": -90.07
   },
   {
     "title": "Controversies in neonatal pharmacology (webinar)",
@@ -53,7 +55,9 @@
     "organiser": "Nemours",
     "url": "https://hottopicsinneonatology.nemours.org/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 38.78,
+    "lon": -77.02
   },
   {
     "title": "ST-utbildningseftermiddag: Infektioner och immunologi hos nyfödda barn",
@@ -96,7 +100,9 @@
     "organiser": "",
     "url": "https://shineneonatology.org/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 28.54,
+    "lon": -81.38
   },
   {
     "title": "Hong Kong POCUS 2027 – Cranial POCUS and Advanced Neurocritical Care Workshop",
@@ -110,7 +116,9 @@
     "organiser": "NeoPeds Academy",
     "url": "https://neopedsacademy.org/workshop/hkpocus2027/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 22.32,
+    "lon": 114.17
   },
   {
     "title": "TINEC 2027 – Pediatric Intensive Care & Neonatal Echocardiography",
@@ -124,7 +132,9 @@
     "organiser": "TINEC",
     "url": "https://tinec.org/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 46.52,
+    "lon": 6.63
   },
   {
     "title": "Neonatal Insights: Best Evidence and Practice in Clinical Neonatology",
@@ -138,7 +148,9 @@
     "organiser": "",
     "url": "https://neonatalinsights.com/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 29.76,
+    "lon": -95.37
   },
   {
     "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
@@ -166,7 +178,9 @@
     "organiser": "St George's Hospital (Beverly Tsai-Goodman)",
     "url": "https://neonatalechocourse.com/course.aspx",
     "added": "2026-12-02",
-    "source": "web"
+    "source": "web",
+    "lat": 51.51,
+    "lon": -0.13
   },
   {
     "title": "AAP Workshop on Neonatal-Perinatal Practice Strategies",
@@ -180,7 +194,9 @@
     "organiser": "American Academy of Pediatrics",
     "url": "https://www.aap.org/2027-Workshop-on-Neonatal-Perinatal-Practice-Strategies",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 32.22,
+    "lon": -110.97
   },
   {
     "title": "NEO: The Conference for Neonatology",
@@ -194,7 +210,9 @@
     "organiser": "Pediatrix",
     "url": "https://www.pediatrix.com/for-clinicians/neo-conference",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 36.17,
+    "lon": -115.14
   },
   {
     "title": "UC Davis Neonatal and Pediatric Point-of-Care Ultrasound Course",
@@ -208,7 +226,9 @@
     "organiser": "UC Davis Health",
     "url": "https://health.ucdavis.edu/pediatrics/academic-programs/neonatal-perinatal-fellowship/pocus/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 38.58,
+    "lon": -121.49
   },
   {
     "title": "International Newborn Brain Conference",
@@ -250,7 +270,9 @@
     "organiser": "Society of Critical Care Medicine (SCCM)",
     "url": "https://sccm.org/Education-Center/Educational-Programming/Critical-Care-Ultrasound/Ultrasound-Pediatric-Neonatal",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 32.72,
+    "lon": -117.16
   },
   {
     "title": "Neonatal Ultrasound Course 2027: Why, how and when an ultrasound image?",
@@ -279,7 +301,9 @@
     "url": "https://neo.barnlakarforeningen.se/kalender/neonatala-transporter-nationell-konferens-stockholm-16-17-3-2027/",
     "added": "2026-11-30",
     "source": "neonatalforeningen",
-    "language": "sv"
+    "language": "sv",
+    "lat": 59.33,
+    "lon": 18.07
   },
   {
     "title": "Cool Topics in Neonatology 2027",
@@ -293,7 +317,9 @@
     "organiser": "CANN",
     "url": "https://canneo.org/cool-topics-in-neonatology-2027/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 36.78,
+    "lon": -119.42
   },
   {
     "title": "Svenska neonatalvårdsregistrets konferens 2027 (SNQ)",
@@ -308,7 +334,9 @@
     "url": "https://www.medscinet.com/snq/",
     "added": "2026-12-03",
     "source": "web",
-    "language": "sv"
+    "language": "sv",
+    "lat": 59.65,
+    "lon": 17.93
   },
   {
     "title": "Focus on POCUS – Neonatal and Pediatric Point-of-Care Ultrasound",
@@ -322,7 +350,9 @@
     "organiser": "Seattle Children's",
     "url": "https://www.seattlechildrens.org/healthcare-professionals/education/conferences-courses/cme/focus-on-pocus/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 47.61,
+    "lon": -122.33
   },
   {
     "title": "PSANZ 2027 – 37th Perinatal Society of Australia and New Zealand Congress",
@@ -336,7 +366,9 @@
     "organiser": "Perinatal Society of Australia and New Zealand (PSANZ)",
     "url": "https://psanz.com.au/congress/",
     "added": "2026-12-03",
-    "source": "web"
+    "source": "web",
+    "lat": -12.46,
+    "lon": 130.84
   },
   {
     "title": "BEST of IPOKRaTES 2027 – Update in Neonatology",
@@ -350,7 +382,9 @@
     "organiser": "IPOKRaTES / LMU University Hospital",
     "url": "https://www.ipokrates.info/seminars/details/best-of-ipokrates-2027",
     "added": "2026-12-02",
-    "source": "web"
+    "source": "web",
+    "lat": 48.14,
+    "lon": 11.58
   },
   {
     "title": "Barnveckan 2027",
@@ -365,7 +399,9 @@
     "url": "https://barnveckan-2027.mkon.se",
     "added": "2026-11-30",
     "source": "neonatalforeningen",
-    "language": "sv"
+    "language": "sv",
+    "lat": 55.6,
+    "lon": 13.0
   },
   {
     "title": "Global Maternal, Newborn and Child Health 2027",
@@ -379,7 +415,9 @@
     "organiser": "BLF Global Barn- och Ungdomshälsa, SFOG, Lund University",
     "url": "https://www.gmnh2027.com",
     "added": "2026-11-30",
-    "source": "neonatalforeningen"
+    "source": "neonatalforeningen",
+    "lat": 55.6,
+    "lon": 13.0
   },
   {
     "title": "PAS 2027 – Pediatric Academic Societies Meeting",
@@ -393,7 +431,9 @@
     "organiser": "Pediatric Academic Societies",
     "url": "https://www.pas-meeting.org/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 44.98,
+    "lon": -93.27
   },
   {
     "title": "Neonatal Hemodynamics & POCUS 2027 – 7th International Course",
@@ -408,7 +448,9 @@
     "url": "https://neonataltraining.org/registration",
     "added": "2026-11-30",
     "source": "ours",
-    "featured": true
+    "featured": true,
+    "lat": 57.71,
+    "lon": 11.97
   },
   {
     "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
@@ -436,7 +478,9 @@
     "organiser": "Uppsala University",
     "url": "https://www.uu.se/en/department/womens-and-childrens-health/research/paediatrics-unit/perinatal-neonatal-and-pediatric-cardiology-research-and-pediatric-surgery/uppsala-symposium-on-the-care-of-tiny-babies",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 59.86,
+    "lon": 17.64
   },
   {
     "title": "ESPNIC 2027 – 36th International Congress",
@@ -450,7 +494,9 @@
     "organiser": "European Society of Paediatric and Neonatal Intensive Care",
     "url": "https://www.mcascientificevents.eu/espnic/welcome/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 47.5,
+    "lon": 19.04
   },
   {
     "title": "ILUS 2027 – 3rd International Lung Ultrasound Symposium",
@@ -464,7 +510,9 @@
     "organiser": "University of Trento",
     "url": "https://event.unitn.it/ilus2027/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 46.07,
+    "lon": 11.12
   },
   {
     "title": "IPOKRaTES – Best Care For Tiny Babies 2027",
@@ -478,7 +526,9 @@
     "organiser": "IPOKRaTES / Mater Mothers' Hospital",
     "url": "https://www.ipokrates.info/seminars/details/best-care-for-tiny-babies-2",
     "added": "2026-12-02",
-    "source": "web"
+    "source": "web",
+    "lat": -27.47,
+    "lon": 153.03
   },
   {
     "title": "NEC Symposium 2027",
@@ -492,7 +542,9 @@
     "organiser": "NEC Society",
     "url": "https://necsociety.org/nec-symposium/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 32.72,
+    "lon": -117.16
   },
   {
     "title": "jENS 2027 – 7th Congress of joint European Neonatal Societies",
@@ -506,7 +558,9 @@
     "organiser": "jENS / ESPR",
     "url": "https://www.mcascientificevents.eu/jens/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 43.26,
+    "lon": -2.93
   },
   {
     "title": "Hot Topics in Neonatology 2027",
@@ -520,6 +574,8 @@
     "organiser": "Nemours",
     "url": "https://hottopicsinneonatology.nemours.org/",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": 38.91,
+    "lon": -77.04
   }
 ]

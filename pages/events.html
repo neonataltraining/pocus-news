@@ -9,12 +9,16 @@
 .ev27 .btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border:0;border-radius:6px;padding:11px 18px;font-size:16px;cursor:pointer;font-family:inherit}
 .ev27 .btn.ghost{background:transparent;border:2px solid #94C5C4;color:#fff}
 .ev27 .btn:hover{filter:brightness(1.08)}
+.ev27 .nearmsg{margin:6px 0 0;font-size:14px;color:#33475b}
+.ev27 .tag.km{background:#E6F2EA;color:#1F6B3A}
+.ev27 #ev27rad[hidden]{display:none}
 .ev27 .w{max-width:1040px;margin:0 auto;padding:30px 16px 40px}
 .ev27 .feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:26px}
 .ev27 .feat .card{border-top:5px solid var(--amber);background:#FFF9EF}
 .ev27 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
 .ev27 .bar input,.ev27 .bar select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#1F2933}
 .ev27 .bar input{flex:1 1 220px;min-width:0}
+.ev27 .bar select{max-width:100%}
 .ev27 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
 .ev27 .chip{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:20px;padding:6px 14px;cursor:pointer}
 .ev27 .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -102,10 +106,13 @@
  <div class="w">
   <div class="feat" id="ev27feat"></div>
   <div class="bar">
-   <input id="ev27q" type="search" placeholder="Search by name, city or country" aria-label="Search events">
+   <input id="ev27q" type="search" placeholder="Search events or places" aria-label="Search events">
    <select id="ev27type" aria-label="Type"><option value="">Courses and conferences</option><option value="course">Courses only</option><option value="conference">Conferences only</option></select>
    <select id="ev27fmt" aria-label="Format"><option value="">In person and online</option><option value="online">Online or hybrid</option><option value="in person">In person only</option></select>
+   <select id="ev27near" aria-label="Distance from"><option value="">📍 Anywhere in the world</option><option value="me">📍 Near me (use my location)</option></select>
+   <select id="ev27rad" aria-label="Distance" hidden><option value="500">within 500 km</option><option value="1000" selected>within 1,000 km</option><option value="2000">within 2,000 km</option><option value="5000">within 5,000 km</option></select>
   </div>
+  <p class="nearmsg" id="ev27nearmsg" hidden></p>
   <div class="chips" id="ev27chips">
    <button class="chip on" data-t="">All topics</button>
    <button class="chip" data-t="pocus">POCUS &amp; ultrasound</button>
@@ -160,6 +167,17 @@
  var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
  var ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
  var TL={pocus:'POCUS & ultrasound',neonatology:'Neonatology',paediatrics:'Paediatrics'};
+ var HUBS=[['Sweden',[['Stockholm',59.33,18.07,'Europe/Stockholm'],['Gothenburg',57.71,11.97],['Malmö',55.6,13.0],['Umeå',63.83,20.26]]],
+  ['Nordic and Baltic',[['Oslo',59.91,10.75,'Europe/Oslo'],['Copenhagen',55.68,12.57,'Europe/Copenhagen'],['Helsinki',60.17,24.94,'Europe/Helsinki'],['Reykjavik',64.15,-21.94,'Atlantic/Reykjavik'],['Tallinn',59.44,24.75,'Europe/Tallinn'],['Riga',56.95,24.11,'Europe/Riga'],['Vilnius',54.69,25.28,'Europe/Vilnius']]],
+  ['Europe',[['London',51.51,-0.13,'Europe/London'],['Dublin',53.35,-6.26,'Europe/Dublin'],['Amsterdam',52.37,4.9,'Europe/Amsterdam'],['Brussels',50.85,4.35,'Europe/Brussels'],['Paris',48.86,2.35,'Europe/Paris'],['Berlin',52.52,13.4,'Europe/Berlin'],['Munich',48.14,11.58],['Zurich',47.38,8.54,'Europe/Zurich'],['Vienna',48.21,16.37,'Europe/Vienna'],['Prague',50.08,14.44,'Europe/Prague'],['Warsaw',52.23,21.01,'Europe/Warsaw'],['Budapest',47.5,19.04,'Europe/Budapest'],['Bucharest',44.43,26.1,'Europe/Bucharest'],['Athens',37.98,23.73,'Europe/Athens'],['Rome',41.9,12.5,'Europe/Rome'],['Milan',45.46,9.19],['Madrid',40.42,-3.7,'Europe/Madrid'],['Barcelona',41.39,2.17],['Lisbon',38.72,-9.14,'Europe/Lisbon'],['Istanbul',41.01,28.98,'Europe/Istanbul'],['Kyiv',50.45,30.52,'Europe/Kyiv']]],
+  ['Middle East and Africa',[['Jerusalem',31.77,35.21,'Asia/Jerusalem'],['Amman',31.95,35.93,'Asia/Amman'],['Beirut',33.89,35.5,'Asia/Beirut'],['Riyadh',24.71,46.68,'Asia/Riyadh'],['Dubai',25.2,55.27,'Asia/Dubai'],['Cairo',30.04,31.24,'Africa/Cairo'],['Lagos',6.52,3.38,'Africa/Lagos'],['Nairobi',-1.29,36.82,'Africa/Nairobi'],['Johannesburg',-26.2,28.05,'Africa/Johannesburg']]],
+  ['Asia and Oceania',[['Delhi',28.61,77.21,'Asia/Kolkata'],['Karachi',24.86,67.01,'Asia/Karachi'],['Singapore',1.35,103.82,'Asia/Singapore'],['Hong Kong',22.32,114.17,'Asia/Hong_Kong'],['Beijing',39.9,116.4,'Asia/Shanghai'],['Seoul',37.57,126.98,'Asia/Seoul'],['Tokyo',35.68,139.69,'Asia/Tokyo'],['Sydney',-33.87,151.21,'Australia/Sydney'],['Brisbane',-27.47,153.03,'Australia/Brisbane'],['Melbourne',-37.81,144.96,'Australia/Melbourne'],['Perth',-31.95,115.86,'Australia/Perth'],['Auckland',-36.85,174.76,'Pacific/Auckland']]],
+  ['Americas',[['New York',40.71,-74.01,'America/New_York'],['Washington, DC',38.91,-77.04],['Chicago',41.88,-87.63,'America/Chicago'],['Houston',29.76,-95.37],['Denver',39.74,-104.99,'America/Denver'],['Los Angeles',34.05,-118.24,'America/Los_Angeles'],['Toronto',43.65,-79.38,'America/Toronto'],['Vancouver',49.28,-123.12,'America/Vancouver'],['Mexico City',19.43,-99.13,'America/Mexico_City'],['Bogotá',4.71,-74.07,'America/Bogota'],['Lima',-12.05,-77.04,'America/Lima'],['São Paulo',-23.55,-46.63,'America/Sao_Paulo'],['Buenos Aires',-34.6,-58.38,'America/Argentina/Buenos_Aires'],['Santiago',-33.45,-70.67,'America/Santiago']]]];
+ var origin=null;
+ function km(a,b,c,d){var r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2),h=x*x+Math.cos(a*r)*Math.cos(c*r)*y*y;return Math.round(12742*Math.asin(Math.sqrt(h)))}
+ function hub(n){var f=null;HUBS.forEach(function(g){g[1].forEach(function(c){if(c[0]==n)f=c})});return f}
+ function tzHub(){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(x){}var f=null;HUBS.forEach(function(g){g[1].forEach(function(c){if(!f&&c[3]==z)f=c})});return f}
+ function dist(e){if(!origin||e.format=='online'||typeof e.lat!='number')return null;return km(origin.lat,origin.lon,e.lat,e.lon)}
  var all=[],topic='',lang='',view='list';try{if(localStorage.getItem('ev27view')=='year')view='year'}catch(x){}
  function $(i){return document.getElementById(i)}
  function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -170,7 +188,7 @@
  function safeUrl(u){return /^https:\/\//.test(u||'')?u:''}
  function card(e,i){
   var a=p(e.start),u=safeUrl(e.url),fm=e.format||'';
-  var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'')+(e.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish language</span>':'');
+  var tags='<span class="tag'+(e.topic=='pocus'?' p':'')+'">'+esc(TL[e.topic]||e.topic)+'</span><span class="tag">'+esc(e.type=='course'?'Course':e.type=='webinar'?'Webinar':'Conference')+'</span>'+(fm?'<span class="tag o">'+esc(fm.charAt(0).toUpperCase()+fm.slice(1))+'</span>':'')+(e.language=='sv'?'<span class="tag sv">🇸🇪 In Swedish language</span>':'')+(dist(e)!==null?'<span class="tag km">≈ '+dist(e).toLocaleString('en-GB')+' km away</span>':'');
   return '<article class="card'+(e.topic=='pocus'?' pocus':'')+(e.featured?' ours':'')+'"><div class="dt"><b>'+a.d+'</b><span>'+M[a.m]+' '+String(a.y).slice(2)+'</span></div><div class="bd">'+(e.featured?'<span class="ourb">★ Our course</span>':'')+'<h4>'+esc(e.title)+'</h4><div class="meta">'+esc(range(e.start,e.end))+(place(e)?' · '+esc(place(e)):'')+(e.organiser?' · '+esc(e.organiser):'')+'</div>'+(e.text?'<div class="meta" style="margin-top:4px">'+esc(e.text)+'</div>':'')+'<div class="tags">'+tags+'</div><div class="act">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Event website →</a>':'')+'<a data-ics="'+i+'">Add to my calendar</a></div></div></article>';
  }
  function icsDate(d,add){var x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+(add||0));return x.toISOString().slice(0,10).replace(/-/g,'')}
@@ -211,6 +229,7 @@
    if(fm=='online'&&!(e.format=='online'||e.format=='hybrid'))return false;
    if(fm=='in person'&&e.format!='in person')return false;
    if(q&&(e.title+' '+place(e)+' '+(e.organiser||'')).toLowerCase().indexOf(q)<0)return false;
+   if(origin&&e.format!='online'&&e.format!='hybrid'){var k=dist(e);if(k===null||k>+$('ev27rad').value)return false}
    return true});
   $('ev27count').textContent=shown.length+(shown.length==1?' upcoming event':' upcoming events');
   $('ev27list').hidden=view!='list';$('ev27year').hidden=view!='year';
@@ -229,6 +248,15 @@
  document.querySelectorAll('.ev27 .vt button').forEach(function(b){b.addEventListener('click',function(){view=b.getAttribute('data-v');try{localStorage.setItem('ev27view',view)}catch(x){}document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x==b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});render()})});
  document.querySelectorAll('.ev27 .vt button').forEach(function(x){var on=x.getAttribute('data-v')==view;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
  $('ev27ics').addEventListener('click',function(ev){ev.preventDefault();if(all.length)dl(all,'neonatal-events.ics')});
+ (function(){var sel=$('ev27near'),h='';HUBS.forEach(function(g){h+='<optgroup label="Near '+esc(g[0])+'">'+g[1].map(function(c){return '<option value="c:'+esc(c[0])+'">'+esc(c[0])+'</option>'}).join('')+'</optgroup>'});sel.insertAdjacentHTML('beforeend',h)})();
+ function setOrigin(o,why){origin=o;$('ev27rad').hidden=!o;var m=$('ev27nearmsg');if(!o){m.hidden=true}else{m.hidden=false;m.textContent='Showing in-person events within '+(+$('ev27rad').value).toLocaleString('en-GB')+' km of '+o.name+(why?' '+why:'')+'. Online and hybrid events are always shown.'}try{localStorage.setItem('ev27near',o?JSON.stringify({v:$('ev27near').value,n:o.name,lat:o.lat,lon:o.lon,r:$('ev27rad').value}):'')}catch(x){}render()}
+ function pick(c,why){setOrigin({name:c[0],lat:c[1],lon:c[2]},why)}
+ function nearMe(){var m=$('ev27nearmsg');m.hidden=false;m.textContent='Finding your location…';var fb=function(){var c=tzHub();if(c){$('ev27near').value='c:'+c[0];pick(c,'(based on your time zone – choose a closer city in the list if you like)')}else{m.textContent='Your location is not available. Please choose the nearest city in the list.';$('ev27near').value='';origin=null;$('ev27rad').hidden=true;render()}};
+  if(!navigator.geolocation){fb();return}var done=false,t=setTimeout(function(){if(!done){done=true;fb()}},8000);
+  try{navigator.geolocation.getCurrentPosition(function(p){if(done)return;done=true;clearTimeout(t);setOrigin({name:'your location',lat:p.coords.latitude,lon:p.coords.longitude})},function(){if(done)return;done=true;clearTimeout(t);fb()},{timeout:7000,maximumAge:3600000})}catch(x){done=true;clearTimeout(t);fb()}}
+ $('ev27near').addEventListener('change',function(){var v=this.value;if(!v)setOrigin(null);else if(v=='me')nearMe();else{var c=hub(v.slice(2));if(c)pick(c)}});
+ $('ev27rad').addEventListener('change',function(){if(origin)setOrigin(origin)});
+ try{var sv=JSON.parse(localStorage.getItem('ev27near')||'null');if(sv&&typeof sv.lat=='number'){$('ev27rad').value=sv.r||'1000';$('ev27near').value=sv.v||'me';origin={name:sv.n,lat:sv.lat,lon:sv.lon};$('ev27rad').hidden=false;var nm=$('ev27nearmsg');nm.hidden=false;nm.textContent='Showing in-person events within '+(+$('ev27rad').value).toLocaleString('en-GB')+' km of '+sv.n+'. Online and hybrid events are always shown.'}}catch(x){}
  ['ev27q','ev27type','ev27fmt'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
  fetch(SRC).then(function(r){return r.json()}).then(function(list){
   var td=today();
