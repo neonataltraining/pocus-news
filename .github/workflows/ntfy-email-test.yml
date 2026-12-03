@@ -1,0 +1,10 @@
+name: ntfy email test (temporary)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -i -X OPTIONS https://ntfy.sh/pocus27-links-7c41e9a2d5 -H "Origin: https://neonataltraining.org" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: title,email,tags" | head -20
+          echo ----
+          curl -s -i -X POST https://ntfy.sh/pocus27-links-7c41e9a2d5 -H "Origin: https://neonataltraining.org" -H "Title: Link suggestion: TEST from Claude" -H "Email: info@neonataltraining.org" -H "Tags: link" -d "TEST: this is how link suggestions from the Useful links page will arrive. You can delete this email."
