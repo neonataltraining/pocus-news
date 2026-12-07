@@ -387,6 +387,21 @@
     "lon": 11.58
   },
   {
+    "title": "Neonatal and Pediatric Point-of-Care Ultrasound Course 2027",
+    "start": "2027-04-10",
+    "end": "2027-04-11",
+    "city": "",
+    "country": "USA",
+    "format": "in person",
+    "type": "course",
+    "topic": "pocus",
+    "organiser": "Children's Hospital Colorado",
+    "url": "https://ce.childrenscolorado.org/system/files/course/2026-08/2027%20Continuing%20Education%20Calendar%20At%20a%20Glance.pdf",
+    "text": "Dates from the organiser's 2027 education calendar (subject to change).",
+    "added": "2026-12-07",
+    "source": "web"
+  },
+  {
     "title": "Barnveckan 2027",
     "start": "2027-04-12",
     "end": "2027-04-15",
@@ -529,6 +544,22 @@
     "source": "web",
     "lat": -27.47,
     "lon": 153.03
+  },
+  {
+    "title": "Neonatal Resuscitation Symposium and Workshop 2027",
+    "start": "2027-09-13",
+    "end": "2027-09-14",
+    "city": "Indianapolis, IN",
+    "country": "USA",
+    "format": "hybrid",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "Indiana University School of Medicine",
+    "url": "https://medicine.iu.edu/pediatrics/specialties/neonatal-perinatal/education/resuscitation-symposium",
+    "added": "2026-12-07",
+    "source": "web",
+    "lat": 39.77,
+    "lon": -86.16
   },
   {
     "title": "NEC Symposium 2027",
