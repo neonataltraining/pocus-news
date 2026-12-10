@@ -231,18 +231,21 @@
     "lon": -121.49
   },
   {
-    "title": "International Newborn Brain Conference",
+    "title": "18th International Newborn Brain Conference (INBBC 2027)",
     "start": "2027-03-11",
     "end": "2027-03-13",
-    "city": "",
+    "city": "São Paulo",
     "country": "Brazil",
     "format": "in person",
     "type": "conference",
     "topic": "neonatology",
     "organiser": "Newborn Brain Society",
-    "url": "https://newbornbrainsociety.org/",
+    "url": "https://www.inbbc.org/en",
     "added": "2026-11-30",
-    "source": "web"
+    "source": "web",
+    "lat": -23.55,
+    "lon": -46.63,
+    "updated": "2026-12-10"
   },
   {
     "title": "17th Swedish Conference on Ultra-Early Intervention",
@@ -309,8 +312,8 @@
     "title": "Cool Topics in Neonatology 2027",
     "start": "2027-03-16",
     "end": "2027-03-18",
-    "city": "",
-    "country": "USA (California)",
+    "city": "San Diego, CA",
+    "country": "USA",
     "format": "in person",
     "type": "conference",
     "topic": "neonatology",
@@ -318,8 +321,9 @@
     "url": "https://canneo.org/cool-topics-in-neonatology-2027/",
     "added": "2026-11-30",
     "source": "web",
-    "lat": 36.78,
-    "lon": -119.42
+    "lat": 32.72,
+    "lon": -117.16,
+    "updated": "2026-12-10"
   },
   {
     "title": "Svenska neonatalvårdsregistrets konferens 2027 (SNQ)",
@@ -466,6 +470,23 @@
     "featured": true,
     "lat": 57.71,
     "lon": 11.97
+  },
+  {
+    "title": "ECMO Conference 2027 – Nordic Light on ECLS",
+    "start": "2027-06-02",
+    "end": "2027-06-04",
+    "city": "Smådalarö (Stockholm archipelago)",
+    "country": "Sweden",
+    "format": "in person",
+    "type": "conference",
+    "topic": "paediatrics",
+    "organiser": "ECMO Centre Karolinska",
+    "url": "https://www.karolinska.se/vard/funktion/funktion-barn-pmi/ecmo/ecmo-conference/",
+    "text": "Neonatal, paediatric and adult ECMO/ECLS.",
+    "added": "2026-12-10",
+    "source": "web",
+    "lat": 59.15,
+    "lon": 18.49
   },
   {
     "title": "Basic Neonatal Cranial Ultrasound Course (online) – ESPR EurUS.Brain",
