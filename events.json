@@ -89,6 +89,23 @@
     "source": "99nicu"
   },
   {
+    "title": "ESPNIC NIV Course in Pediatric and Neonatal Acute Setting",
+    "start": "2027-01-12",
+    "end": "2027-04-13",
+    "city": "Barcelona",
+    "country": "Spain",
+    "format": "hybrid",
+    "type": "course",
+    "topic": "paediatrics",
+    "organiser": "Sant Joan de Déu Education (endorsed by ESPNIC)",
+    "url": "https://formacion.sjdhospitalbarcelona.org/en/trainings/espnic-niv-course-pediatric-neonatal-acute-setting",
+    "text": "Blended course: online theory 12 Jan – 13 Apr 2027, hands-on days in Barcelona 11–12 March 2027.",
+    "added": "2026-12-14",
+    "source": "web",
+    "lat": 41.38,
+    "lon": 2.1
+  },
+  {
     "title": "SHINE Neonatology Conference",
     "start": "2027-01-20",
     "end": "2027-01-22",
