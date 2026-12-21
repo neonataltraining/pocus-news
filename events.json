@@ -248,6 +248,23 @@
     "lon": -121.49
   },
   {
+    "title": "BAPM Spring Conference 2027",
+    "start": "2027-03-09",
+    "end": "2027-03-10",
+    "city": "Northampton",
+    "country": "UK",
+    "format": "hybrid",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "British Association of Perinatal Medicine (BAPM)",
+    "url": "https://www.bapm.org/events/bapm-spring-conference-2027",
+    "text": "Conference for neonatal and paediatric trainees, ANNPs and AHPPPs: updates on key clinical topics. Mercure Northampton and online.",
+    "added": "2026-12-21",
+    "source": "web",
+    "lat": 52.24,
+    "lon": -0.9
+  },
+  {
     "title": "18th International Newborn Brain Conference (INBBC 2027)",
     "start": "2027-03-11",
     "end": "2027-03-13",
