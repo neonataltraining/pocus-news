@@ -377,6 +377,23 @@
     "lon": 17.93
   },
   {
+    "title": "Neonatal Neurology (NeoNATE) – Bristol",
+    "start": "2027-03-18",
+    "end": "2027-03-19",
+    "city": "Bristol",
+    "country": "UK",
+    "format": "in person",
+    "type": "course",
+    "topic": "neonatology",
+    "organiser": "British Association of Perinatal Medicine (BAPM)",
+    "url": "https://www.bapm.org/events/neonatal-neurology-neonate-bristol",
+    "text": "Two-day course on neonatal neurology: neurological examination, seizures, EEG and aEEG, encephalopathy, neonatal stroke and preterm brain injury.",
+    "added": "2026-12-28",
+    "source": "web",
+    "lat": 51.45,
+    "lon": -2.59
+  },
+  {
     "title": "Focus on POCUS – Neonatal and Pediatric Point-of-Care Ultrasound",
     "start": "2027-04-03",
     "end": "2027-04-04",
