@@ -200,6 +200,23 @@
     "lon": -0.13
   },
   {
+    "title": "EPIQ 2027 Conference / Canadian Neonatal Network Annual Meeting",
+    "start": "2027-01-30",
+    "end": "2027-02-02",
+    "city": "Montréal",
+    "country": "Canada",
+    "format": "",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "Canadian Neonatal Network / CPTBN (EPIQ)",
+    "url": "https://event.fourwaves.com/epiq2027/pages",
+    "text": "Hotel Bonaventure, Montréal.",
+    "added": "2027-01-01",
+    "source": "web",
+    "lat": 45.5,
+    "lon": -73.57
+  },
+  {
     "title": "AAP Workshop on Neonatal-Perinatal Practice Strategies",
     "start": "2027-02-05",
     "end": "2027-02-07",
@@ -230,6 +247,23 @@
     "source": "web",
     "lat": 36.17,
     "lon": -115.14
+  },
+  {
+    "title": "43rd Annual Children's National Symposium: ECMO and Advanced Therapies",
+    "start": "2027-02-21",
+    "end": "2027-02-24",
+    "city": "Keystone, CO",
+    "country": "USA",
+    "format": "",
+    "type": "conference",
+    "topic": "neonatology",
+    "organiser": "Division of Neonatology, Children's National Hospital",
+    "url": "https://web.cvent.com/event/532f62b6-510c-4375-97f4-3029cd8f12fc",
+    "text": "Neonatal, paediatric and adult ECMO. Keystone Conference Center.",
+    "added": "2027-01-01",
+    "source": "web",
+    "lat": 39.61,
+    "lon": -105.95
   },
   {
     "title": "UC Davis Neonatal and Pediatric Point-of-Care Ultrasound Course",
